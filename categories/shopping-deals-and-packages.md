@@ -4,7 +4,7 @@
 
 Compare prices, watch drops, track packages, and shop for cars or resale.
 
-**13** bots. Third-party and unofficial. Read the template before you add it.
+**14** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -21,6 +21,7 @@ Compare prices, watch drops, track packages, and shop for cars or resale.
 - [Receipt Keeper](#bot-3ZpWwU-KhU953eArYJ8ST)
 - [Deal Hunter Pro](#bot-XGBeRjIUfrFYedFffCTuL)
 - [Vivian](#bot-tl1Ih8-CLh1fwTp51jqme)
+- [Deal Hunter](#bot-jnAhcm2OXGRNzDKZG6s62)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -37,6 +38,7 @@ Compare prices, watch drops, track packages, and shop for cars or resale.
 | <a id="bot-3ZpWwU-KhU953eArYJ8ST"></a>**Receipt Keeper** | Keeps every receipt in your own spreadsheet: snap a photo or forward an email, add a note if you like, and it logs merchant, date and amount with no data entry | [@KentBWeber](https://x.com/KentBWeber) | [Add](https://x.ai/bot/3ZpWwU-KhU953eArYJ8ST) |
 | <a id="bot-XGBeRjIUfrFYedFffCTuL"></a>**Deal Hunter Pro** | Name any product and it finds the lowest real delivered price across major retailers, including shipping, tax, coupon codes and cashback; buys only with your OK | [@RV\_Attila](https://x.com/RV_Attila) | [Add](https://x.ai/bot/XGBeRjIUfrFYedFffCTuL) |
 | <a id="bot-tl1Ih8-CLh1fwTp51jqme"></a>**Vivian** | Personal shopper that hunts deals, checks codes and sales, keeps your weekly shopping list, verifies stock, and keeps an eye on incoming packages | [@MyTeslaMoonship](https://x.com/MyTeslaMoonship) | [Add](https://x.ai/bot/tl1Ih8-CLh1fwTp51jqme) |
+| <a id="bot-jnAhcm2OXGRNzDKZG6s62"></a>**Deal Hunter** | Watches the deal categories, brands and items you care about, checks real prices on store pages, and alerts you only to deals worth your attention | [@nima\_owji](https://x.com/nima_owji) | [Add](https://x.ai/bot/jnAhcm2OXGRNzDKZG6s62) |
 
 ---
 

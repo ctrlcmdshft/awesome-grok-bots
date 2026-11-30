@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-11-30
+
+Added 18 bots. The list now has 345. Each new entry keeps `date_added: 2026-11-30`. Category and subcategory slugs already matched this list, so none were remapped. No existing name or link was duplicated, so none were skipped. WhatsApper names Martin Gontovnikas with an empty `creator_handle`, so that name stays plain text.
+
+- X (Twitter) Cleanup (1): AI回复专杀
+- Money, Bills & Insurance (5): Electricity Rate Finder, Cell Phone Plan Finder, Money Leak Fixer, Disaster Recovery Bot, Amazon Refund Hunter 📦💲
+- Shopping, Deals & Packages (1): Deal Hunter
+- Productivity, Research & News (4): Digg - the latest everything, Radar - Human reviews of the latest and greatest, INDEXX · Save everything, WhatsApper
+- Bot Tools (Manage Your Bots) (2): Live Bot Map, Chief of Staff
+- Travel (1): Drive Window
+- X Creators & Content (4): Creative Video Studio, Content Cascade, Social Media Manager, Grok Bot Video Studio
+
+Removed Refund & Renewal Tracker ([@RumNCodeDev](https://x.com/RumNCodeDev)) because `https://x.ai/bot/wjfSNLEQBOthTC1MZFdDn` returned 404 on rechecks. Quick start, stacks, and tips did not mention it, so none were pointed at a replacement. The list now has 345.
+
+Privacy Scrub (althetime, [@madmenai](https://x.com/madmenai)): `https://x.ai/bot/wyNvkQCu0NJfEj8tze6P0` opened Reno Planner. The link is now `https://x.ai/bot/EHLL9thMLCLUE020Oycj4`. The description no longer says the link opens Reno Planner.
+
+Eight tips went into [Tips & Tricks](guides/tips-and-tricks.md). Give each bot one job and let a manager bot coordinate, because an overloaded bot starts dropping things ([@elonmusk](https://x.com/elonmusk/status/2126413886576590925)). After you add a template, the bot's first reply lists the apps that need a fresh sign-in (Official: [Grok Bot changelog v1.3.0, Nov 24, 2026](https://x.ai/changelog/bot)). A sold-out product card offers "Notify me" and tells you when that seller has it again (Official: [Grok Bot changelog](https://x.ai/changelog/bot)). Typing @ in chat also lists team Bots you can reach but haven't added yet (Official: [Grok Bot changelog](https://x.ai/changelog/bot)). You can ask a bot to send voice memos back; bots work in CarPlay and Tesla; outbound calls show as an inline card with approval controls, a recap and the full conversation (Official: [Giving Grok Bot a voice](https://x.ai/bot/guides/giving-grok-bot-a-voice)). Before sharing a Team Bot, review its apps, secrets and files, since teammates can use them in their chats; members' chats stay private (Official: [Grok Bot for admins](https://x.ai/bot/guides/grok-bot-for-admins)). For research bots, require a source for every fact and have the bot flag shaky ones ([@DallasAptGP](https://x.com/DallasAptGP/status/2126751711285186891)). For deal and shopping bots, make "never buy anything without asking me" the first rule ([@0xjmori](https://x.com/0xjmori/status/2125227960877597047)). Later tips were renumbered. Tip 7 still points at bots on this list; the privacy-recheck tip is now 55.
+
+[Grok Bot Directory](https://grok-bot.directory) was added to [Where to Find More Bots](guides/where-to-find-more-bots.md): a community directory with Trending, Top and New tabs and per-bot add counts that reviews submissions before listing.
+
 ## 2026-11-26
 
 Added Mangrove (thanks @blkrbbt-design, #1); added Grok Bots Market to [Where to Find More Bots](guides/where-to-find-more-bots.md) (thanks @linksee-dev, #2); added a disclaimer. The list now has 328. Expanded the disclaimer with a trademark notice, and a note that bots can change, move, or go offline and that listings are removed on request.

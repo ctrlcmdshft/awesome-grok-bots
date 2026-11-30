@@ -13,7 +13,7 @@ Find people-search and data-broker listings, file removals, and recheck.
 - [Ghost](#bot-852IE_26SAlD0C02ZUoDR)
 - [Data Hunter](#bot-PnIOFosmQkczUGE6Fjzhl)
 - [Privacy Cleaner](#bot-5xaVi-TUgqQaWyFyuyidS)
-- [Privacy Scrub](#bot-wyNvkQCu0NJfEj8tze6P0)
+- [Privacy Scrub](#bot-EHLL9thMLCLUE020Oycj4)
 - [Invisible Man](#bot-avOGLCUGcrQ0T23v2lENG)
 - [Number Scrubber](#bot-DGCc_1csoUkxOktganZFa)
 - [Spam-Call Scrubber](#bot-fUj6TYhiW_cjtzWvbsFgz)
@@ -32,7 +32,7 @@ Find people-search and data-broker listings, file removals, and recheck.
 | <a id="bot-852IE_26SAlD0C02ZUoDR"></a>**Ghost** | Removes address, phones, and emails; free opt-outs + rechecks | [@gambrill](https://x.com/gambrill) | [Add](https://x.ai/bot/852IE_26SAlD0C02ZUoDR) |
 | <a id="bot-PnIOFosmQkczUGE6Fjzhl"></a>**Data Hunter** | Finds listings and files opt-outs + legal deletion emails | [@SeaKingOptions](https://x.com/SeaKingOptions) | [Add](https://x.ai/bot/PnIOFosmQkczUGE6Fjzhl) |
 | <a id="bot-5xaVi-TUgqQaWyFyuyidS"></a>**Privacy Cleaner** | Submits approved opt-outs, logs everything, sets recheck routines | [@NostraTomas](https://x.com/NostraTomas) | [Add](https://x.ai/bot/5xaVi-TUgqQaWyFyuyidS) |
-| <a id="bot-wyNvkQCu0NJfEj8tze6P0"></a>**Privacy Scrub** | Finds email/number exposure across breaches, spam lists, people-search, and Google; region-aware. The link currently opens Reno Planner by the same creator. | [@madmenai](https://x.com/madmenai) | [Add](https://x.ai/bot/wyNvkQCu0NJfEj8tze6P0) |
+| <a id="bot-EHLL9thMLCLUE020Oycj4"></a>**Privacy Scrub** | Finds email/number exposure across breaches, spam lists, people-search, and Google; region-aware. | [@madmenai](https://x.com/madmenai) | [Add](https://x.ai/bot/EHLL9thMLCLUE020Oycj4) |
 | <a id="bot-avOGLCUGcrQ0T23v2lENG"></a>**Invisible Man** | Scrubs name, number, and address; Do Not Call; junk credit offers; monthly rechecks | — | [Add](https://x.ai/bot/avOGLCUGcrQ0T23v2lENG) |
 | <a id="bot-DGCc_1csoUkxOktganZFa"></a>**Number Scrubber** | Focused solely on getting your phone number off people-search & data-broker sites | Crypto | [Add](https://x.ai/bot/DGCc_1csoUkxOktganZFa) |
 | <a id="bot-fUj6TYhiW_cjtzWvbsFgz"></a>**Spam-Call Scrubber** | Popular free skill — finds number on sites, files opt-outs, handles confirmations, rechecks monthly | [@MinimalDuck](https://x.com/MinimalDuck) | [Add](https://x.ai/bot/fUj6TYhiW_cjtzWvbsFgz) |

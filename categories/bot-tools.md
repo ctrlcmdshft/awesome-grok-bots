@@ -4,7 +4,7 @@
 
 Build plugins, cut routine usage, and back up bot setups.
 
-**18** bots. Third-party and unofficial. Read the template before you add it.
+**20** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -26,6 +26,8 @@ Build plugins, cut routine usage, and back up bot setups.
 - [Grokvis](#bot-dOrBkhpwk1lUNPmyRC2Mo)
 - [Script This Routine](#bot-opM4RljMN_9IfQAIdybZv)
 - [Snoop](#bot-L4a4AB4fu9_TpT25oSc4D)
+- [Live Bot Map](#bot-74waKUTMnScf5UIudfo4f)
+- [Chief of Staff](#bot-gBu4zMhtjvcot9XlYQ9v8)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -47,6 +49,8 @@ Build plugins, cut routine usage, and back up bot setups.
 | <a id="bot-dOrBkhpwk1lUNPmyRC2Mo"></a>**Grokvis** | Bot command center for anyone running several Grok Bots: builds a crew dashboard with Inbox, Urgent actions, Ideas, Claim Check, and a theme switcher | [@teedubya](https://x.com/teedubya) | [Add](https://x.ai/bot/dOrBkhpwk1lUNPmyRC2Mo) |
 | <a id="bot-opM4RljMN_9IfQAIdybZv"></a>**Script This Routine** | Cuts bot usage by turning mechanical routine checks into small tested scripts and trimming setups | [@Kevin\_Logan](https://x.com/Kevin_Logan) | [Add](https://x.ai/bot/opM4RljMN_9IfQAIdybZv) |
 | <a id="bot-L4a4AB4fu9_TpT25oSc4D"></a>**Snoop** | Studies your bots and chats, turns how you work into shared playbooks and consolidates them into a few lead bots | [@Heamanth\_alturi](https://x.com/Heamanth_alturi) | [Add](https://x.ai/bot/L4a4AB4fu9_TpT25oSc4D) |
+| <a id="bot-74waKUTMnScf5UIudfo4f"></a>**Live Bot Map** | Shows a live animated map of every bot you run | [@kylekane](https://x.com/kylekane) | [Add](https://x.ai/bot/74waKUTMnScf5UIudfo4f) |
+| <a id="bot-gBu4zMhtjvcot9XlYQ9v8"></a>**Chief of Staff** | One point of contact that routes your requests to your other bots and tracks each task | [@ashleyschendel](https://x.com/ashleyschendel) | [Add](https://x.ai/bot/gBu4zMhtjvcot9XlYQ9v8) |
 
 ---
 

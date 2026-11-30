@@ -4,7 +4,7 @@
 
 See what posted well, cut clips, and draft replies.
 
-**13** bots. Third-party and unofficial. Read the template before you add it.
+**17** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -21,6 +21,10 @@ See what posted well, cut clips, and draft replies.
 - [Content Multiplier](#bot-Ex2d5VlVJj1v4glfI6SCp)
 - [GTA 6 Clip Producer](#bot-rIUSrwj-LfLm8Qpte2nLM)
 - [X Algorithm Watcher](#bot-GdPQ314tCRrlkQW3uJXNS)
+- [Creative Video Studio](#bot-g-_ahneHRIUAQIyrscdSb)
+- [Content Cascade](#bot-k0lpe-Njz1-ZPZxUmfsIn)
+- [Social Media Manager](#bot-JnUUEbresBQCAD8wXD9gM)
+- [Grok Bot Video Studio](#bot-wVv54dUKjA2MYaq1XMCzN)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -37,6 +41,10 @@ See what posted well, cut clips, and draft replies.
 | <a id="bot-Ex2d5VlVJj1v4glfI6SCp"></a>**Content Multiplier** | Turns one idea into a scored content pack for X, LinkedIn, short video, YouTube and newsletters | [@VibeMarketer\_](https://x.com/VibeMarketer_) | [Add](https://x.ai/bot/Ex2d5VlVJj1v4glfI6SCp) |
 | <a id="bot-rIUSrwj-LfLm8Qpte2nLM"></a>**GTA 6 Clip Producer** | Turns GTA 6 stream VODs into credited, captioned vertical clips and post drafts | [@Av1dlive](https://x.com/Av1dlive) | [Add](https://x.ai/bot/rIUSrwj-LfLm8Qpte2nLM) |
 | <a id="bot-GdPQ314tCRrlkQW3uJXNS"></a>**X Algorithm Watcher** | Checks X's open-source algorithm repo daily and explains changes in plain words, citing the exact lines | [@biscuitweb](https://x.com/biscuitweb) | [Add](https://x.ai/bot/GdPQ314tCRrlkQW3uJXNS) |
+| <a id="bot-g-_ahneHRIUAQIyrscdSb"></a>**Creative Video Studio** | Turns phone clips into a finished video with no editing experience: plans the story, then cuts and captions | [@MarsHomestead](https://x.com/MarsHomestead) | [Add](https://x.ai/bot/g-_ahneHRIUAQIyrscdSb) |
+| <a id="bot-k0lpe-Njz1-ZPZxUmfsIn"></a>**Content Cascade** | Turns one idea into a content pack (sourced X thread, carousel, short video, LinkedIn version) in your voice; nothing posts without approval | [@MichaelGannotti](https://x.com/MichaelGannotti) | [Add](https://x.ai/bot/k0lpe-Njz1-ZPZxUmfsIn) |
+| <a id="bot-JnUUEbresBQCAD8wXD9gM"></a>**Social Media Manager** | Plans posts across X, Instagram, TikTok, YouTube, Facebook and LinkedIn with a weekly calendar, captions, hooks and video scripts | [@1776\_13](https://x.com/1776_13) | [Add](https://x.ai/bot/JnUUEbresBQCAD8wXD9gM) |
+| <a id="bot-wVv54dUKjA2MYaq1XMCzN"></a>**Grok Bot Video Studio** | AI video studio built on Grok Imagine for explainers, shorts, podcasts and promos | [@MichaelGannotti](https://x.com/MichaelGannotti) | [Add](https://x.ai/bot/wVv54dUKjA2MYaq1XMCzN) |
 
 ---
 

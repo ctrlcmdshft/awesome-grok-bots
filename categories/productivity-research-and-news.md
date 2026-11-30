@@ -4,7 +4,7 @@
 
 Research, news, reading, and learning.
 
-**21** bots. Third-party and unofficial. Read the template before you add it.
+**25** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -29,6 +29,10 @@ Research, news, reading, and learning.
 - [Model Notifier](#bot-cCBzxPeJyseV7DiLYLW3S)
 - [Nearby Reminders](#bot-osi4qnCsyi_E_58tQShCJ)
 - [Civic Watchdog](#bot-cNPq6HWAjSxenTAhr0i_Q)
+- [Digg - the latest everything](#bot-hnCoH0rDfxOFnTB8oNyVf)
+- [Radar - Human reviews of the latest and greatest](#bot-FCUJY-XF7YkzaxTJyhd3B)
+- [INDEXX · Save everything](#bot-Vn8tnMK2GyiFmnWNoF0gT)
+- [WhatsApper](#bot-Lr1qQk4Csgtz127NJPpQ2)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -53,6 +57,10 @@ Research, news, reading, and learning.
 | <a id="bot-cCBzxPeJyseV7DiLYLW3S"></a>**Model Notifier** | Alerts you when a major AI lab releases a new model, with what's new, where to use it and its benchmarks, then follows up hours later with how people are reacting | [@blueemi99](https://x.com/blueemi99) | [Add](https://x.ai/bot/cCBzxPeJyseV7DiLYLW3S) |
 | <a id="bot-osi4qnCsyi_E_58tQShCJ"></a>**Nearby Reminders** | A location-based to-do list: tie items to a store, address or kind of place and get a nudge when your phone shows you're nearby | [@kcmcdonald](https://x.com/kcmcdonald) | [Add](https://x.ai/bot/osi4qnCsyi_E_58tQShCJ) |
 | <a id="bot-cNPq6HWAjSxenTAhr0i_Q"></a>**Civic Watchdog** | Nonpartisan public-records researcher that follows a US city, county or agency's money, contracts and votes | [@LibertarianLars](https://x.com/LibertarianLars) | [Add](https://x.ai/bot/cNPq6HWAjSxenTAhr0i_Q) |
+| <a id="bot-hnCoH0rDfxOFnTB8oNyVf"></a>**Digg - the latest everything** | Sends a scored top 10 of the day's news in the categories you pick | [@digg](https://x.com/digg) | [Add](https://x.ai/bot/hnCoH0rDfxOFnTB8oNyVf) |
+| <a id="bot-FCUJY-XF7YkzaxTJyhd3B"></a>**Radar - Human reviews of the latest and greatest** | Researches what people say about a product across Reddit, X, Hacker News, YouTube and more, with sources and confidence scores | [@kevinrose](https://x.com/kevinrose) | [Add](https://x.ai/bot/FCUJY-XF7YkzaxTJyhd3B) |
+| <a id="bot-Vn8tnMK2GyiFmnWNoF0gT"></a>**INDEXX · Save everything** | Turns Instagram saves and X bookmarks into a searchable, cited wiki in Google Drive or Dropbox | [@kevinrose](https://x.com/kevinrose) | [Add](https://x.ai/bot/Vn8tnMK2GyiFmnWNoF0gT) |
+| <a id="bot-Lr1qQk4Csgtz127NJPpQ2"></a>**WhatsApper** | Reads your WhatsApp chats and drafts replies in your voice; sends only after you approve | Martin Gontovnikas | [Add](https://x.ai/bot/Lr1qQk4Csgtz127NJPpQ2) |
 
 ---
 
