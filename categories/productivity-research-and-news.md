@@ -18,7 +18,6 @@ Research, news, reading, and learning.
 - [Dropped-Ball Scanner](#bot-E-uo4CQ__9GjtWYhWLPQF)
 - [Bookmarks Brain](#bot-e6ZhqDkcH5ch4vCMwvpvp)
 - [Doc Merger](#bot-tMEJdHdRUQHgQMOOy-xjj)
-- [One Thing](#bot-fUdSeYAu8zNxDFZfVmyxt)
 - [Margin](#bot-GqStm_9by2_ffroZOIC3V)
 - [Phone Call Bot](#bot-5VOzTZvBuUv2bhQUqIXjj)
 - [Competitor Watch](#bot-iTKQ09ZMtiV9K9JkwCbmA)
@@ -33,6 +32,7 @@ Research, news, reading, and learning.
 - [Radar - Human reviews of the latest and greatest](#bot-FCUJY-XF7YkzaxTJyhd3B)
 - [INDEXX · Save everything](#bot-Vn8tnMK2GyiFmnWNoF0gT)
 - [WhatsApper](#bot-Lr1qQk4Csgtz127NJPpQ2)
+- [Rabbit Hole](#bot-9dQm-Og5iVrM7bnfjSFvS)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -46,7 +46,6 @@ Research, news, reading, and learning.
 | <a id="bot-E-uo4CQ__9GjtWYhWLPQF"></a>**Dropped-Ball Scanner** | Evening sweep of your email, texts, chat and meeting notes that catches unanswered asks and promises you made, ranked by how much they matter | [@Austen](https://x.com/Austen) | [Add](https://x.ai/bot/E-uo4CQ__9GjtWYhWLPQF) |
 | <a id="bot-e6ZhqDkcH5ch4vCMwvpvp"></a>**Bookmarks Brain** | Turns your X bookmarks into a searchable Markdown wiki with topic pages, saved in Git and updated weekly; only reads X and never posts | [@sayfism](https://x.com/sayfism) | [Add](https://x.ai/bot/e6ZhqDkcH5ch4vCMwvpvp) |
 | <a id="bot-tMEJdHdRUQHgQMOOy-xjj"></a>**Doc Merger** | Turns a scattered pile of documents into one master file (PDF plus HTML, Word and TXT) with an ordered table of contents and a check that every file made it in | [@BrianRoemmele](https://x.com/BrianRoemmele) | [Add](https://x.ai/bot/tMEJdHdRUQHgQMOOy-xjj) |
-| <a id="bot-fUdSeYAu8zNxDFZfVmyxt"></a>**One Thing** | For to-do-list paralysis (built for ADHD): dump everything in and get one thing for today plus a 5-minute first step, no setup | [@KomoriGenjiro](https://x.com/KomoriGenjiro) | [Add](https://x.ai/bot/fUdSeYAu8zNxDFZfVmyxt) |
 | <a id="bot-GqStm_9by2_ffroZOIC3V"></a>**Margin** | Sweeps your calendars hourly for conflicts, pile-ups and missing rest, and fixes only what you allow | [@zackproser](https://x.com/zackproser) | [Add](https://x.ai/bot/GqStm_9by2_ffroZOIC3V) |
 | <a id="bot-5VOzTZvBuUv2bhQUqIXjj"></a>**Phone Call Bot** | Makes real phone calls for you (cancellations, refunds, reservations) and reports back | Bowlboy | [Add](https://x.ai/bot/5VOzTZvBuUv2bhQUqIXjj) |
 | <a id="bot-iTKQ09ZMtiV9K9JkwCbmA"></a>**Competitor Watch** | Checks competitors' public pages (site, pricing, changelog, blog, job posts, and public X) against last time and sends one short digest of real changes with a source link, staying quiet when nothing changed | [@CaliLumberJack](https://x.com/CaliLumberJack) | [Add](https://x.ai/bot/iTKQ09ZMtiV9K9JkwCbmA) |
@@ -61,6 +60,7 @@ Research, news, reading, and learning.
 | <a id="bot-FCUJY-XF7YkzaxTJyhd3B"></a>**Radar - Human reviews of the latest and greatest** | Researches what people say about a product across Reddit, X, Hacker News, YouTube and more, with sources and confidence scores | [@kevinrose](https://x.com/kevinrose) | [Add](https://x.ai/bot/FCUJY-XF7YkzaxTJyhd3B) |
 | <a id="bot-Vn8tnMK2GyiFmnWNoF0gT"></a>**INDEXX · Save everything** | Turns Instagram saves and X bookmarks into a searchable, cited wiki in Google Drive or Dropbox | [@kevinrose](https://x.com/kevinrose) | [Add](https://x.ai/bot/Vn8tnMK2GyiFmnWNoF0gT) |
 | <a id="bot-Lr1qQk4Csgtz127NJPpQ2"></a>**WhatsApper** | Reads your WhatsApp chats and drafts replies in your voice; sends only after you approve | Martin Gontovnikas | [Add](https://x.ai/bot/Lr1qQk4Csgtz127NJPpQ2) |
+| <a id="bot-9dQm-Og5iVrM7bnfjSFvS"></a>**Rabbit Hole** | Curiosity coach for things you find on X and in AI news: send a post, screenshot or topic and it fact-checks it, explains it plainly and shows how to use it | [@Sivateja](https://x.com/Sivateja) | [Add](https://x.ai/bot/9dQm-Og5iVrM7bnfjSFvS) |
 
 ---
 

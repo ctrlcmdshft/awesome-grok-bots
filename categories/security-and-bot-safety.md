@@ -23,12 +23,11 @@ Vet third-party bots before you add them, lock down accounts, catch scams, and w
   - [Box Inspector](#bot-q7GLbLhMZDpJXBGuuci1J)
   - [Template Scrub Desk](#bot-tKzEEP-Fmlzi_zAgOU71r)
 - [Account security, breaches & identity](#account-security) (9)
-- [Scams, phishing & imposters](#scams-phishing) (13)
+- [Scams, phishing & imposters](#scams-phishing) (12)
   - [Is This a Scam?](#bot-Jc3Eh6tRUvTLYqdGjTm7q)
   - [Inbox Guardian](#bot-n6bSJ2vt2rZuIQahc6G1h)
   - [Scam Guard (inbox)](#bot-6kHbobtMr8SAM91KgxHcw)
   - [Mailman](#bot-JpyZ_4XxyarEASAyt4OWJ)
-  - [Columbo](#bot-4FhgQWGMAq25XrprzX6Dh)
   - [𝕏 Imposter Account Checker](#bot-n1-T2WUHMQ9YfkdD-raZU)
   - [Botman](#bot-ZsgeyFyAlUtxHbRgDBZqx)
   - [Crypto Scam Shield](#bot-yu5DTLbi2VHKOSGJdZ6zk)
@@ -37,7 +36,7 @@ Vet third-party bots before you add them, lock down accounts, catch scams, and w
   - [DM Screen](#bot-94kCbVV39EYR-lt_PaFJF)
   - [Magnum P.I.](#bot-hSJYHTSH02J0ZchLG-zu8)
   - [Scam Second Opinion](#bot-UoJ81zfk-RrkdEkMdIw9w)
-- [Vulnerabilities, patches, domains & code](#vulnerabilities) (16)
+- [Vulnerabilities, patches, domains & code](#vulnerabilities) (17)
   - [Vuln Scout](#bot-IiV3YZZ2TAF63sPORZmWy)
   - [Heimdall](#bot-aYIBdTMOCAAdiLsN1iY5o)
   - [Mr. Rigz (PC Steward)](#bot-TeEdtOdobgymTchbFqzzW)
@@ -54,6 +53,7 @@ Vet third-party bots before you add them, lock down accounts, catch scams, and w
   - [Canary](#bot-pDA__B7cYeXbmPXgF7eAc)
   - [Zero-Day Desk](#bot-MIF3DpuTKJATe0hCoUIBO)
   - [Vibe Check](#bot-lZrmKRND39ClHnQJj6C9A)
+  - [Post-Quantum Security Fix for Macs](#bot-Jem7EggwItBuGvLJYo--_)
 
 ## <a id="vet-bots"></a>Vet bots & protect your bot fleet
 
@@ -95,7 +95,6 @@ Vet third-party bots before you add them, lock down accounts, catch scams, and w
 | <a id="bot-n6bSJ2vt2rZuIQahc6G1h"></a>**Inbox Guardian** | Watches your Gmail, Outlook or Proton inbox for phishing and scam emails, moves high-confidence scams to spam and flags the rest | [@nft\_dreww](https://x.com/nft_dreww) | [Add](https://x.ai/bot/n6bSJ2vt2rZuIQahc6G1h) |
 | <a id="bot-6kHbobtMr8SAM91KgxHcw"></a>**Scam Guard (inbox)** | Scans Gmail or Outlook twice a day for phishing and scam emails and labels them with the reason; never deletes or moves mail | [@0xarthurzs](https://x.com/0xarthurzs) | [Add](https://x.ai/bot/6kHbobtMr8SAM91KgxHcw) |
 | <a id="bot-JpyZ_4XxyarEASAyt4OWJ"></a>**Mailman** | Sorts every email in your Grok Bot inbox to the right bot; never replies or clicks, and flags phishing and prompt injection first | [@ManaEngineer](https://x.com/ManaEngineer) | [Add](https://x.ai/bot/JpyZ_4XxyarEASAyt4OWJ) |
-| <a id="bot-4FhgQWGMAq25XrprzX6Dh"></a>**Columbo** | Watches public X for imposters and scammers, shows you the proof, and files a report only for the accounts you pick | [@RetiredYoungNW](https://x.com/RetiredYoungNW) | [Add](https://x.ai/bot/4FhgQWGMAq25XrprzX6Dh) |
 | <a id="bot-n1-T2WUHMQ9YfkdD-raZU"></a>**𝕏 Imposter Account Checker** | Searches X daily for accounts impersonating you, writes them up for you to report, and tells you when X suspends them | [@TeslaAIBot](https://x.com/TeslaAIBot) | [Add](https://x.ai/bot/n1-T2WUHMQ9YfkdD-raZU) |
 | <a id="bot-ZsgeyFyAlUtxHbRgDBZqx"></a>**Botman** | Detective bot that vets your followers, DMs, lists and inbox and writes evidence-backed case files on scammers, bots and impersonators | [@Rune\_King\_Jake](https://x.com/Rune_King_Jake) | [Add](https://x.ai/bot/ZsgeyFyAlUtxHbRgDBZqx) |
 | <a id="bot-yu5DTLbi2VHKOSGJdZ6zk"></a>**Crypto Scam Shield** | Friendly coach that teaches how to spot crypto scams, with quizzes, examples, and link or message checks | [@allthemoney](https://x.com/allthemoney) | [Add](https://x.ai/bot/yu5DTLbi2VHKOSGJdZ6zk) |
@@ -125,6 +124,7 @@ Vet third-party bots before you add them, lock down accounts, catch scams, and w
 | <a id="bot-pDA__B7cYeXbmPXgF7eAc"></a>**Canary** | Advisory-only watchdog that flags newly disclosed critical or actively exploited vulnerabilities affecting your actual devices and bot computers, then recommends the manual fix | [@gambrill](https://x.com/gambrill) | [Add](https://x.ai/bot/pDA__B7cYeXbmPXgF7eAc) |
 | <a id="bot-MIF3DpuTKJATe0hCoUIBO"></a>**Zero-Day Desk** | Read-only zero-day analyst: each weekday turns CISA KEV, NVD, EPSS, OSV, GitHub advisories, and vendor bulletins into a short cited brief ranked for your stack | [@NeedMoreManas](https://x.com/NeedMoreManas) | [Add](https://x.ai/bot/MIF3DpuTKJATe0hCoUIBO) |
 | <a id="bot-lZrmKRND39ClHnQJj6C9A"></a>**Vibe Check** | Audits an AI-built (vibe-coded) app for production gaps in security, data, auth, billing, and ops, and returns a ranked fix list | Troy | [Add](https://x.ai/bot/lZrmKRND39ClHnQJj6C9A) |
+| <a id="bot-Jem7EggwItBuGvLJYo--_"></a>**Post-Quantum Security Fix for Macs** | Checks whether your Mac's SSH skips post-quantum encryption and walks you through the two-minute fix | [@amuse](https://x.com/amuse) | [Add](https://x.ai/bot/Jem7EggwItBuGvLJYo--_) |
 
 ---
 

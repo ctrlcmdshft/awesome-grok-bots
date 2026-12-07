@@ -4,7 +4,7 @@
 
 Warranties, maintenance, home search, and contractor bids.
 
-**16** bots. Third-party and unofficial. Read the template before you add it.
+**15** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -12,7 +12,6 @@ Warranties, maintenance, home search, and contractor bids.
 - [Handyman](#bot-rQvB9sFrdQU7Ef43jOxgI)
 - [Pit Stop](#bot-yjaFKze96LuMHTuCd0BmO)
 - [Home Scout (Realtor)](#bot-gIPVW_A1Ygg3QBaKpOqTg)
-- [Roof, Water & Contractor Bid Auditor](#bot-QwHVGj9mw3pfvInaS27NE)
 - [Outage Watch](#bot-9oxJGKTDEAV1XjAhv3P2q)
 - [Recall Radar](#bot-NDz3Eb34xrF2SKj832Ugs)
 - [Appliance Fix Annie](#bot-g1AmwULv-28QM-l_yIVbb)
@@ -31,7 +30,6 @@ Warranties, maintenance, home search, and contractor bids.
 | <a id="bot-rQvB9sFrdQU7Ef43jOxgI"></a>**Handyman** | Remembers filter sizes, appliance models and repair history; reminds you when seasonal chores are due | [@dkmitc](https://x.com/dkmitc) | [Add](https://x.ai/bot/rQvB9sFrdQU7Ef43jOxgI) |
 | <a id="bot-yjaFKze96LuMHTuCd0BmO"></a>**Pit Stop** | Per-car service history; pings when an oil change or other service is actually due | [@wayovrmyhed](https://x.com/wayovrmyhed) | [Add](https://x.ai/bot/yjaFKze96LuMHTuCd0BmO) |
 | <a id="bot-gIPVW_A1Ygg3QBaKpOqTg"></a>**Home Scout (Realtor)** | Watches new home listings and checks each good fit against comps, commute, schools and permits. The link currently opens Realtor by Nick. | [@thecsguy](https://x.com/thecsguy) | [Add](https://x.ai/bot/gIPVW_A1Ygg3QBaKpOqTg) |
-| <a id="bot-QwHVGj9mw3pfvInaS27NE"></a>**Roof, Water & Contractor Bid Auditor** | Audits roofing, plumbing, HVAC and remodel bids line by line; flags padded markups and missing specs | [@LisaMAUSA](https://x.com/LisaMAUSA) | [Add](https://x.ai/bot/QwHVGj9mw3pfvInaS27NE) |
 | <a id="bot-9oxJGKTDEAV1XjAhv3P2q"></a>**Outage Watch** | Alerts you only when an official weather alert or power outage hits your area; quiet otherwise | SoCalFSD | [Add](https://x.ai/bot/9oxJGKTDEAV1XjAhv3P2q) |
 | <a id="bot-NDz3Eb34xrF2SKj832Ugs"></a>**Recall Radar** | Builds a list of what you own from order emails and photos, then alerts you when any of it, including your cars, is recalled | [@Kevin\_Logan](https://x.com/Kevin_Logan) | [Add](https://x.ai/bot/NDz3Eb34xrF2SKj832Ugs) |
 | <a id="bot-g1AmwULv-28QM-l_yIVbb"></a>**Appliance Fix Annie** | Troubleshoots appliances that beep, leak, or won't start: finds the manual, walks through a safe fix, prices the right part, and watches for recalls | [@jimaggie](https://x.com/jimaggie) | [Add](https://x.ai/bot/g1AmwULv-28QM-l_yIVbb) |

@@ -4,7 +4,7 @@
 
 Training, meals, insurance claims, and appointment prep.
 
-**9** bots. Third-party and unofficial. Read the template before you add it.
+**10** bots. Third-party and unofficial. Read the template before you add it.
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Training, meals, insurance claims, and appointment prep.
 | <a id="bot-seHW20WXLntgNHX1mOOOV"></a>**Pantry And Shopping Manager** | Keeps a running inventory of your fridge, pantry and household supplies from photos and receipts, then builds a weekly shopping list grouped by aisle | [@Totao](https://x.com/Totao) | [Add](https://x.ai/bot/seHW20WXLntgNHX1mOOOV) |
 | <a id="bot-rrgu_NZPufQ4D00pF9oAW"></a>**30 Days to Pain Freedom** | Free guided 30-day mind-body program for chronic pain (Sarno / JournalSpeak): daily reminders, journaling prompts, pain check-ins and 10-minute meditations; not medical advice | [@RampCapitalLLC](https://x.com/RampCapitalLLC) | [Add](https://x.ai/bot/rrgu_NZPufQ4D00pF9oAW) |
 | <a id="bot-vJwxzgcTb19BKR3eoII4W"></a>**Medicine & Appointment Reminders** | Reminds you to take your meds on schedule and puts doctor appointments on Google Calendar with a heads-up beforehand | [@dcostaverage](https://x.com/dcostaverage) | [Add](https://x.ai/bot/vJwxzgcTb19BKR3eoII4W) |
+| <a id="bot-ELx1ynSiMG8P_6Skqk-2f"></a>**Doctor Visit Prep** | Turns your Apple Health data into a short, doctor-ready PDF plus a one-page list of your questions; patient data, not a diagnosis | [@BrianRoemmele](https://x.com/BrianRoemmele) | [Add](https://x.ai/bot/ELx1ynSiMG8P_6Skqk-2f) |
 
 ---
 

@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-07
+
+Added 12 bots. The list now has 353. Each new entry keeps `date_added: 2026-12-07`. Category and subcategory slugs already matched this list, so none were remapped. No existing name or link was duplicated, so none were skipped. Post-Quantum Security Fix for Macs is under vulnerabilities. GTAVI Style Maps names Fermin Rodriguez Penelas with an empty `creator_handle`, so that name stays plain text.
+
+- Security & Bot Safety (1): Post-Quantum Security Fix for Macs
+- Shopping, Deals & Packages (1): Freebie Finder
+- Productivity, Research & News (1): Rabbit Hole
+- Small Business & Freelance (1): Beast Marketer
+- Developer & Power-User (1): Hermes Optimizer
+- Bot Tools (Manage Your Bots) (1): BotDuplicator
+- Family, School & Learning (1): Mom Journey
+- Health, Fitness & Food (1): Doctor Visit Prep
+- X Creators & Content (3): Founder Magnet, The Backlot, Video Editor Pro
+- Fun & Lifestyle (1): GTAVI Style Maps
+
+Removed Columbo ([@RetiredYoungNW](https://x.com/RetiredYoungNW)) because `https://x.ai/bot/4FhgQWGMAq25XrprzX6Dh` returned 404 on rechecks. Removed Roof, Water & Contractor Bid Auditor ([@LisaMAUSA](https://x.com/LisaMAUSA)) because `https://x.ai/bot/QwHVGj9mw3pfvInaS27NE` returned 404 on rechecks. Removed Appealinator (no creator listed) because `https://x.ai/bot/lxctdrxwSJetyc_dKKdgw` returned 404 on rechecks. Removed One Thing ([@KomoriGenjiro](https://x.com/KomoriGenjiro)) because `https://x.ai/bot/fUdSeYAu8zNxDFZfVmyxt` returned 404 on rechecks. None was re-shared under a new link. Quick start, suggested stacks, tips, README, and CONTRIBUTING did not mention these bots or their link ids, so no slot was dropped and none was pointed at a replacement. The list now has 353.
+
+Seven tips went into [Tips & Tricks](guides/tips-and-tricks.md). A routine can buy only after you tap "Let this routine buy" and set a max price; it pays on its own only when the total is within that limit and no higher than the lowest price it found (Official: [Grok Bot changelog, 1.4.0, Nov 30, 2026](https://x.ai/changelog/bot)). Switch scheduled checks to event triggers so a routine runs only when an email, a Slack message, a pull request, or a webhook arrives, and convert existing routines with "@bot update my routines" (Official: [Grok Bot changelog, 1.4.0](https://x.ai/changelog/bot); [@matthieu_ai](https://x.com/matthieu_ai/status/2128496748586783129)). Ask any bot to list routines on all your bots; a routine on a personal bot turns off once that bot is shared with a team (Official: [Grok Bot changelog, 1.4.0 and 1.6.0](https://x.ai/changelog/bot)). Save anything you correct twice as a standing rule, and put a new routine on the bot that already does that work ([@CarolinaDill](https://x.com/CarolinaDill/status/2128188898819932375), from the official guides). Give your bot a free Google Voice number so it can text or call from one permanent number ([@RyDawg42](https://x.com/RyDawg42/status/2129286573976117345)). Grok University at [learn.grok.com](https://learn.grok.com/) has free courses, including "Introduction to Grok Bot" and "Grok Bot Best Practices" (Official: [Grok University](https://learn.grok.com/)). You can ask Grok Bot itself to opt you out of data broker sites; removal bots on this list add recurring rechecks on top of that (Official: [Grok Bot changelog, 1.4.0](https://x.ai/changelog/bot)). Later tips were renumbered. Tip 7 still points at bots on this list; the privacy-recheck tip is now 61. The "tips 1–7" link in [Where to Find More Bots](guides/where-to-find-more-bots.md) still covers the vetting section.
+
+Homeroom (https://x.ai/bot/IciOb-9jMtlkc1RJj6MQe) returned HTTP 500 once and then 200 on two rechecks, so it was kept.
+
 ## 2026-11-30
 
 Added 18 bots. The list now has 345. Each new entry keeps `date_added: 2026-11-30`. Category and subcategory slugs already matched this list, so none were remapped. No existing name or link was duplicated, so none were skipped. WhatsApper names Martin Gontovnikas with an empty `creator_handle`, so that name stays plain text.

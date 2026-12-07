@@ -4,7 +4,7 @@
 
 Build plugins, cut routine usage, and back up bot setups.
 
-**20** bots. Third-party and unofficial. Read the template before you add it.
+**21** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -28,6 +28,7 @@ Build plugins, cut routine usage, and back up bot setups.
 - [Snoop](#bot-L4a4AB4fu9_TpT25oSc4D)
 - [Live Bot Map](#bot-74waKUTMnScf5UIudfo4f)
 - [Chief of Staff](#bot-gBu4zMhtjvcot9XlYQ9v8)
+- [BotDuplicator](#bot-7iQt9Mvk9AFKZAUiG9Wia)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -51,6 +52,7 @@ Build plugins, cut routine usage, and back up bot setups.
 | <a id="bot-L4a4AB4fu9_TpT25oSc4D"></a>**Snoop** | Studies your bots and chats, turns how you work into shared playbooks and consolidates them into a few lead bots | [@Heamanth\_alturi](https://x.com/Heamanth_alturi) | [Add](https://x.ai/bot/L4a4AB4fu9_TpT25oSc4D) |
 | <a id="bot-74waKUTMnScf5UIudfo4f"></a>**Live Bot Map** | Shows a live animated map of every bot you run | [@kylekane](https://x.com/kylekane) | [Add](https://x.ai/bot/74waKUTMnScf5UIudfo4f) |
 | <a id="bot-gBu4zMhtjvcot9XlYQ9v8"></a>**Chief of Staff** | One point of contact that routes your requests to your other bots and tracks each task | [@ashleyschendel](https://x.com/ashleyschendel) | [Add](https://x.ai/bot/gBu4zMhtjvcot9XlYQ9v8) |
+| <a id="bot-7iQt9Mvk9AFKZAUiG9Wia"></a>**BotDuplicator** | When a bot slows down because its chat is too long, makes a fresh copy with a short chat that keeps everything and makes sure no routine runs twice | [@CarolinaDill](https://x.com/CarolinaDill) | [Add](https://x.ai/bot/7iQt9Mvk9AFKZAUiG9Wia) |
 
 ---
 

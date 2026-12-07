@@ -1,9 +1,9 @@
 # Awesome Grok Bots
 
-[![Bots](https://img.shields.io/badge/bots-345-2563eb?style=flat-square)](#categories)
-[![Updated November 30, 2026](https://img.shields.io/badge/updated-2026--11--30-64748b?style=flat-square)](CHANGELOG.md)
+[![Bots](https://img.shields.io/badge/bots-353-2563eb?style=flat-square)](#categories)
+[![Updated December 7, 2026](https://img.shields.io/badge/updated-2026--12--07-64748b?style=flat-square)](CHANGELOG.md)
 
-A curated list of **345** third-party Grok Bots. Privacy and cleanup come first: people-search removals, spam, inboxes, and old posts. The rest cover security, home network, money, shopping, productivity, and everyday life.
+A curated list of **353** third-party Grok Bots. Privacy and cleanup come first: people-search removals, spam, inboxes, and old posts. The rest cover security, home network, money, shopping, productivity, and everyday life.
 
 These bots are unofficial and third-party. They are not made or endorsed by xAI. Review each bot before you add it. Most ask before they send email, file a form, delete, or block anything.
 
@@ -26,21 +26,21 @@ Counts and category pages are generated from [`data/bots.yaml`](data/bots.yaml).
     - [Home Network, Smart Home & Tech Help](categories/home-network-and-tech.md) (38)
   - [Money and shopping](#money)
     - [Money, Bills & Insurance](categories/money-bills-and-insurance.md) (28)
-    - [Renters, Legal & Benefits](categories/renters-legal-and-benefits.md) (5)
-    - [Shopping, Deals & Packages](categories/shopping-deals-and-packages.md) (14)
+    - [Renters, Legal & Benefits](categories/renters-legal-and-benefits.md) (4)
+    - [Shopping, Deals & Packages](categories/shopping-deals-and-packages.md) (15)
   - [Work and tools](#work)
     - [Productivity, Research & News](categories/productivity-research-and-news.md) (25)
-    - [Small Business & Freelance](categories/small-business-and-freelance.md) (14)
-    - [Developer & Power-User](categories/developer-and-power-user.md) (16)
-    - [Bot Tools (Manage Your Bots)](categories/bot-tools.md) (20)
+    - [Small Business & Freelance](categories/small-business-and-freelance.md) (15)
+    - [Developer & Power-User](categories/developer-and-power-user.md) (17)
+    - [Bot Tools (Manage Your Bots)](categories/bot-tools.md) (21)
   - [Home and life](#life)
-    - [Home, Car & Household](categories/home-car-and-household.md) (16)
-    - [Family, School & Learning](categories/family-school-and-learning.md) (8)
-    - [Health, Fitness & Food](categories/health-fitness-and-food.md) (9)
+    - [Home, Car & Household](categories/home-car-and-household.md) (15)
+    - [Family, School & Learning](categories/family-school-and-learning.md) (9)
+    - [Health, Fitness & Food](categories/health-fitness-and-food.md) (10)
     - [Travel](categories/travel.md) (12)
     - [Career & Job Search](categories/career-and-job-search.md) (5)
-    - [X Creators & Content](categories/x-creators-and-content.md) (17)
-    - [Fun & Lifestyle](categories/fun-and-lifestyle.md) (7)
+    - [X Creators & Content](categories/x-creators-and-content.md) (20)
+    - [Fun & Lifestyle](categories/fun-and-lifestyle.md) (8)
 - [Guides](#guides)
   - [Suggested Stacks](guides/suggested-stacks.md)
   - [Making Bots Work Together](guides/making-bots-work-together.md)
@@ -70,28 +70,22 @@ More combinations are on [Suggested Stacks](guides/suggested-stacks.md).
 <a id="recently-added"></a>
 ## Recently added
 
-18 bots with `date_added` on November 30, 2026.
+12 bots with `date_added` on December 7, 2026.
 
 | Bot | What it does | Creator | Category | Link |
 | --- | --- | --- | --- | --- |
-| [Deal Hunter](categories/shopping-deals-and-packages.md#bot-jnAhcm2OXGRNzDKZG6s62) | Watches the deal categories, brands and items you care about, checks real prices on store pages, and alerts you only to deals worth your attention | [@nima\_owji](https://x.com/nima_owji) | [Shopping, Deals & Packages](categories/shopping-deals-and-packages.md) | [Add](https://x.ai/bot/jnAhcm2OXGRNzDKZG6s62) |
-| [Electricity Rate Finder](categories/money-bills-and-insurance.md#bot-YBtuSWXn4lT-wAC2-tjPw) | Finds the cheapest electricity plan for your actual usage, rechecks monthly for one at least 10% cheaper, and reminds you to switch | [@amuse](https://x.com/amuse) | [Money, Bills & Insurance](categories/money-bills-and-insurance.md) | [Add](https://x.ai/bot/YBtuSWXn4lT-wAC2-tjPw) |
-| [Cell Phone Plan Finder](categories/money-bills-and-insurance.md#bot-RJSudgYj7pjh-0xawMGkf) | Finds the cheapest cell plan with coverage where you live that fits the data you actually use, counting phone payoffs | [@amuse](https://x.com/amuse) | [Money, Bills & Insurance](categories/money-bills-and-insurance.md) | [Add](https://x.ai/bot/RJSudgYj7pjh-0xawMGkf) |
-| [AI回复专杀](categories/x-cleanup.md#bot-ItooxHD14jyOy6z3ZyU94) | Screens accounts that reply to you for likely AI reply-bots, with a confidence level and the posts as evidence (bot page in Chinese) | [@klarkxy](https://x.com/klarkxy) | [X (Twitter) Cleanup](categories/x-cleanup.md) | [Add](https://x.ai/bot/ItooxHD14jyOy6z3ZyU94) |
-| [Money Leak Fixer](categories/money-bills-and-insurance.md#bot-MteUI492WRpBly1G5k6c0) | Finds money you're quietly losing, like forgotten auto-renewals and idle cash earning almost nothing, and shows the yearly cost | [@monetization\_x](https://x.com/monetization_x) | [Money, Bills & Insurance](categories/money-bills-and-insurance.md) | [Add](https://x.ai/bot/MteUI492WRpBly1G5k6c0) |
-| [Creative Video Studio](categories/x-creators-and-content.md#bot-g-_ahneHRIUAQIyrscdSb) | Turns phone clips into a finished video with no editing experience: plans the story, then cuts and captions | [@MarsHomestead](https://x.com/MarsHomestead) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/g-_ahneHRIUAQIyrscdSb) |
-| [Disaster Recovery Bot](categories/money-bills-and-insurance.md#bot-zMTOJdTkhRl4bmz1orHfZ) | Helps wildfire, flood and hurricane survivors track insurance claims, FEMA and SBA aid, grants, rebates and permit refunds | [@therossg](https://x.com/therossg) | [Money, Bills & Insurance](categories/money-bills-and-insurance.md) | [Add](https://x.ai/bot/zMTOJdTkhRl4bmz1orHfZ) |
-| [Drive Window](categories/travel.md#bot-TXi2kVIZ5zdDyUATh_AFd) | Picks the best time to leave for a trip using your route and arrival time, National Weather Service forecasts, state road conditions and typical traffic | [@BrianRoemmele](https://x.com/BrianRoemmele) | [Travel](categories/travel.md) | [Add](https://x.ai/bot/TXi2kVIZ5zdDyUATh_AFd) |
-| [Content Cascade](categories/x-creators-and-content.md#bot-k0lpe-Njz1-ZPZxUmfsIn) | Turns one idea into a content pack (sourced X thread, carousel, short video, LinkedIn version) in your voice; nothing posts without approval | [@MichaelGannotti](https://x.com/MichaelGannotti) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/k0lpe-Njz1-ZPZxUmfsIn) |
-| [Social Media Manager](categories/x-creators-and-content.md#bot-JnUUEbresBQCAD8wXD9gM) | Plans posts across X, Instagram, TikTok, YouTube, Facebook and LinkedIn with a weekly calendar, captions, hooks and video scripts | [@1776\_13](https://x.com/1776_13) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/JnUUEbresBQCAD8wXD9gM) |
-| [Amazon Refund Hunter 📦💲](categories/money-bills-and-insurance.md#bot-uvOhl9nxUXQt2_KDIJdvX) | Audits your Amazon return history for re-charged returns, missing or short refunds, and refund gaps, then follows up with Amazon | [@TitaniumTomP](https://x.com/TitaniumTomP) | [Money, Bills & Insurance](categories/money-bills-and-insurance.md) | [Add](https://x.ai/bot/uvOhl9nxUXQt2_KDIJdvX) |
-| [Live Bot Map](categories/bot-tools.md#bot-74waKUTMnScf5UIudfo4f) | Shows a live animated map of every bot you run | [@kylekane](https://x.com/kylekane) | [Bot Tools (Manage Your Bots)](categories/bot-tools.md) | [Add](https://x.ai/bot/74waKUTMnScf5UIudfo4f) |
-| [Digg - the latest everything](categories/productivity-research-and-news.md#bot-hnCoH0rDfxOFnTB8oNyVf) | Sends a scored top 10 of the day's news in the categories you pick | [@digg](https://x.com/digg) | [Productivity, Research & News](categories/productivity-research-and-news.md) | [Add](https://x.ai/bot/hnCoH0rDfxOFnTB8oNyVf) |
-| [Radar - Human reviews of the latest and greatest](categories/productivity-research-and-news.md#bot-FCUJY-XF7YkzaxTJyhd3B) | Researches what people say about a product across Reddit, X, Hacker News, YouTube and more, with sources and confidence scores | [@kevinrose](https://x.com/kevinrose) | [Productivity, Research & News](categories/productivity-research-and-news.md) | [Add](https://x.ai/bot/FCUJY-XF7YkzaxTJyhd3B) |
-| [INDEXX · Save everything](categories/productivity-research-and-news.md#bot-Vn8tnMK2GyiFmnWNoF0gT) | Turns Instagram saves and X bookmarks into a searchable, cited wiki in Google Drive or Dropbox | [@kevinrose](https://x.com/kevinrose) | [Productivity, Research & News](categories/productivity-research-and-news.md) | [Add](https://x.ai/bot/Vn8tnMK2GyiFmnWNoF0gT) |
-| [Chief of Staff](categories/bot-tools.md#bot-gBu4zMhtjvcot9XlYQ9v8) | One point of contact that routes your requests to your other bots and tracks each task | [@ashleyschendel](https://x.com/ashleyschendel) | [Bot Tools (Manage Your Bots)](categories/bot-tools.md) | [Add](https://x.ai/bot/gBu4zMhtjvcot9XlYQ9v8) |
-| [WhatsApper](categories/productivity-research-and-news.md#bot-Lr1qQk4Csgtz127NJPpQ2) | Reads your WhatsApp chats and drafts replies in your voice; sends only after you approve | Martin Gontovnikas | [Productivity, Research & News](categories/productivity-research-and-news.md) | [Add](https://x.ai/bot/Lr1qQk4Csgtz127NJPpQ2) |
-| [Grok Bot Video Studio](categories/x-creators-and-content.md#bot-wVv54dUKjA2MYaq1XMCzN) | AI video studio built on Grok Imagine for explainers, shorts, podcasts and promos | [@MichaelGannotti](https://x.com/MichaelGannotti) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/wVv54dUKjA2MYaq1XMCzN) |
+| [Doctor Visit Prep](categories/health-fitness-and-food.md#bot-ELx1ynSiMG8P_6Skqk-2f) | Turns your Apple Health data into a short, doctor-ready PDF plus a one-page list of your questions; patient data, not a diagnosis | [@BrianRoemmele](https://x.com/BrianRoemmele) | [Health, Fitness & Food](categories/health-fitness-and-food.md) | [Add](https://x.ai/bot/ELx1ynSiMG8P_6Skqk-2f) |
+| [Post-Quantum Security Fix for Macs](categories/security-and-bot-safety.md#bot-Jem7EggwItBuGvLJYo--_) | Checks whether your Mac's SSH skips post-quantum encryption and walks you through the two-minute fix | [@amuse](https://x.com/amuse) | [Security & Bot Safety](categories/security-and-bot-safety.md) | [Add](https://x.ai/bot/Jem7EggwItBuGvLJYo--_) |
+| [Beast Marketer](categories/small-business-and-freelance.md#bot-Ti4cnV5ahg476ydR-hGol) | Research-first marketing team in one bot: finds what your niche is talking about, drafts hooks, posts and scripts in your voice, plans a calendar and reviews results weekly; draft-only, with sources | [@ryangrowthh](https://x.com/ryangrowthh) | [Small Business & Freelance](categories/small-business-and-freelance.md) | [Add](https://x.ai/bot/Ti4cnV5ahg476ydR-hGol) |
+| [Founder Magnet](categories/x-creators-and-content.md#bot-9xTCmKXauMlA22MNzZ-vJ) | Content coach for X creators that sends two draft posts a day aimed at drawing collaboration and sponsorship offers; you post them yourself | [@boye\_eth](https://x.com/boye_eth) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/9xTCmKXauMlA22MNzZ-vJ) |
+| [The Backlot](categories/x-creators-and-content.md#bot-h6ueF_b_4HFtPwccuslFj) | All-in-one Grok Imagine studio that takes a rough idea or a few photos through prompts, images and video to a finished, captioned edit with consistent characters | [@MsAshBash420](https://x.com/MsAshBash420) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/h6ueF_b_4HFtPwccuslFj) |
+| [Hermes Optimizer](categories/developer-and-power-user.md#bot-Arbkb1r_dbR0dXRkVYHOr) | Keeps a Hermes Agent install fast and up to date: builds a knowledge vault from official docs, audits read-only, applies approved fixes with rollback and runs weekly maintenance | [@MichaelGannotti](https://x.com/MichaelGannotti) | [Developer & Power-User](categories/developer-and-power-user.md) | [Add](https://x.ai/bot/Arbkb1r_dbR0dXRkVYHOr) |
+| [Mom Journey](categories/family-school-and-learning.md#bot-hWr0h1qyoDRLr5mB6ZW6C) | Short, calm check-ins from the first positive pregnancy test through age 5, with questions to bring to your next appointment | [@drbellahqw](https://x.com/drbellahqw) | [Family, School & Learning](categories/family-school-and-learning.md) | [Add](https://x.ai/bot/hWr0h1qyoDRLr5mB6ZW6C) |
+| [GTAVI Style Maps](categories/fun-and-lifestyle.md#bot-5pcDpuOeXTgAcVMUpOvVW) | Turns any city or town into a print-ready map poster in the GTA 6 map style, built from real OpenStreetMap and Overture data | Fermin Rodriguez Penelas | [Fun & Lifestyle](categories/fun-and-lifestyle.md) | [Add](https://x.ai/bot/5pcDpuOeXTgAcVMUpOvVW) |
+| [BotDuplicator](categories/bot-tools.md#bot-7iQt9Mvk9AFKZAUiG9Wia) | When a bot slows down because its chat is too long, makes a fresh copy with a short chat that keeps everything and makes sure no routine runs twice | [@CarolinaDill](https://x.com/CarolinaDill) | [Bot Tools (Manage Your Bots)](categories/bot-tools.md) | [Add](https://x.ai/bot/7iQt9Mvk9AFKZAUiG9Wia) |
+| [Freebie Finder](categories/shopping-deals-and-packages.md#bot-KzwRsh9lTaWw8m5pq3_C0) | Finds free samples, brand giveaways, sweepstakes and free game drops, each scam-checked with an official link, cost and end date | [@1776\_13](https://x.com/1776_13) | [Shopping, Deals & Packages](categories/shopping-deals-and-packages.md) | [Add](https://x.ai/bot/KzwRsh9lTaWw8m5pq3_C0) |
+| [Video Editor Pro](categories/x-creators-and-content.md#bot-3k-LvjLvhBWsrUyPc0XVg) | Turns raw clips into finished edits, Shorts and social posts with titles, motion graphics, captions and an original soundtrack, and finds clip-worthy moments in long videos | [@brflux](https://x.com/brflux) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/3k-LvjLvhBWsrUyPc0XVg) |
+| [Rabbit Hole](categories/productivity-research-and-news.md#bot-9dQm-Og5iVrM7bnfjSFvS) | Curiosity coach for things you find on X and in AI news: send a post, screenshot or topic and it fact-checks it, explains it plainly and shows how to use it | [@Sivateja](https://x.com/Sivateja) | [Productivity, Research & News](categories/productivity-research-and-news.md) | [Add](https://x.ai/bot/9dQm-Og5iVrM7bnfjSFvS) |
 
 <a id="categories"></a>
 ## Categories
@@ -121,8 +115,8 @@ Vetting bots, account security, scams, patches, and the home network.
 Bills, insurance, shopping, and packages.
 
 - [**Money, Bills & Insurance**](categories/money-bills-and-insurance.md) (28) — Cut bills, find money you may be owed, and track spending, taxes, and insurance.
-- [**Renters, Legal & Benefits**](categories/renters-legal-and-benefits.md) (5) — Leases and deposits, consumer-rights letters, property-tax appeals, and veterans' claims.
-- [**Shopping, Deals & Packages**](categories/shopping-deals-and-packages.md) (14) — Compare prices, watch drops, track packages, and shop for cars or resale.
+- [**Renters, Legal & Benefits**](categories/renters-legal-and-benefits.md) (4) — Leases and deposits, consumer-rights letters, property-tax appeals, and veterans' claims.
+- [**Shopping, Deals & Packages**](categories/shopping-deals-and-packages.md) (15) — Compare prices, watch drops, track packages, and shop for cars or resale.
 
 <a id="work"></a>
 ### Work and tools
@@ -130,22 +124,22 @@ Bills, insurance, shopping, and packages.
 Research, developer tools, and bots that manage other bots.
 
 - [**Productivity, Research & News**](categories/productivity-research-and-news.md) (25) — Research, news, reading, and learning.
-- [**Small Business & Freelance**](categories/small-business-and-freelance.md) (14) — Bookkeeping, month-end close, and chasing unpaid invoices.
-- [**Developer & Power-User**](categories/developer-and-power-user.md) (16) — Shell, local models, Mac tools, and bridges from other assistants.
-- [**Bot Tools (Manage Your Bots)**](categories/bot-tools.md) (20) — Build plugins, cut routine usage, and back up bot setups.
+- [**Small Business & Freelance**](categories/small-business-and-freelance.md) (15) — Bookkeeping, month-end close, and chasing unpaid invoices.
+- [**Developer & Power-User**](categories/developer-and-power-user.md) (17) — Shell, local models, Mac tools, and bridges from other assistants.
+- [**Bot Tools (Manage Your Bots)**](categories/bot-tools.md) (21) — Build plugins, cut routine usage, and back up bot setups.
 
 <a id="life"></a>
 ### Home and life
 
 Home, health, travel, work, and everything else.
 
-- [**Home, Car & Household**](categories/home-car-and-household.md) (16) — Warranties, maintenance, home search, and contractor bids.
-- [**Family, School & Learning**](categories/family-school-and-learning.md) (8) — School portals, IEPs, co-parenting, homework help, library cards, and languages.
-- [**Health, Fitness & Food**](categories/health-fitness-and-food.md) (9) — Training, meals, insurance claims, and appointment prep.
+- [**Home, Car & Household**](categories/home-car-and-household.md) (15) — Warranties, maintenance, home search, and contractor bids.
+- [**Family, School & Learning**](categories/family-school-and-learning.md) (9) — School portals, IEPs, co-parenting, homework help, library cards, and languages.
+- [**Health, Fitness & Food**](categories/health-fitness-and-food.md) (10) — Training, meals, insurance claims, and appointment prep.
 - [**Travel**](categories/travel.md) (12) — Road trips, flights, parks, packing, and snow.
 - [**Career & Job Search**](categories/career-and-job-search.md) (5) — Find roles, tailor a resume, and practice interviews.
-- [**X Creators & Content**](categories/x-creators-and-content.md) (17) — See what posted well, cut clips, and draft replies.
-- [**Fun & Lifestyle**](categories/fun-and-lifestyle.md) (7) — Sports, skywatching, tabletop games, and voting.
+- [**X Creators & Content**](categories/x-creators-and-content.md) (20) — See what posted well, cut clips, and draft replies.
+- [**Fun & Lifestyle**](categories/fun-and-lifestyle.md) (8) — Sports, skywatching, tabletop games, and voting.
 
 <a id="guides"></a>
 ## Guides

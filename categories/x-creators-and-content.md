@@ -4,7 +4,7 @@
 
 See what posted well, cut clips, and draft replies.
 
-**17** bots. Third-party and unofficial. Read the template before you add it.
+**20** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -25,6 +25,9 @@ See what posted well, cut clips, and draft replies.
 - [Content Cascade](#bot-k0lpe-Njz1-ZPZxUmfsIn)
 - [Social Media Manager](#bot-JnUUEbresBQCAD8wXD9gM)
 - [Grok Bot Video Studio](#bot-wVv54dUKjA2MYaq1XMCzN)
+- [Founder Magnet](#bot-9xTCmKXauMlA22MNzZ-vJ)
+- [The Backlot](#bot-h6ueF_b_4HFtPwccuslFj)
+- [Video Editor Pro](#bot-3k-LvjLvhBWsrUyPc0XVg)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -45,6 +48,9 @@ See what posted well, cut clips, and draft replies.
 | <a id="bot-k0lpe-Njz1-ZPZxUmfsIn"></a>**Content Cascade** | Turns one idea into a content pack (sourced X thread, carousel, short video, LinkedIn version) in your voice; nothing posts without approval | [@MichaelGannotti](https://x.com/MichaelGannotti) | [Add](https://x.ai/bot/k0lpe-Njz1-ZPZxUmfsIn) |
 | <a id="bot-JnUUEbresBQCAD8wXD9gM"></a>**Social Media Manager** | Plans posts across X, Instagram, TikTok, YouTube, Facebook and LinkedIn with a weekly calendar, captions, hooks and video scripts | [@1776\_13](https://x.com/1776_13) | [Add](https://x.ai/bot/JnUUEbresBQCAD8wXD9gM) |
 | <a id="bot-wVv54dUKjA2MYaq1XMCzN"></a>**Grok Bot Video Studio** | AI video studio built on Grok Imagine for explainers, shorts, podcasts and promos | [@MichaelGannotti](https://x.com/MichaelGannotti) | [Add](https://x.ai/bot/wVv54dUKjA2MYaq1XMCzN) |
+| <a id="bot-9xTCmKXauMlA22MNzZ-vJ"></a>**Founder Magnet** | Content coach for X creators that sends two draft posts a day aimed at drawing collaboration and sponsorship offers; you post them yourself | [@boye\_eth](https://x.com/boye_eth) | [Add](https://x.ai/bot/9xTCmKXauMlA22MNzZ-vJ) |
+| <a id="bot-h6ueF_b_4HFtPwccuslFj"></a>**The Backlot** | All-in-one Grok Imagine studio that takes a rough idea or a few photos through prompts, images and video to a finished, captioned edit with consistent characters | [@MsAshBash420](https://x.com/MsAshBash420) | [Add](https://x.ai/bot/h6ueF_b_4HFtPwccuslFj) |
+| <a id="bot-3k-LvjLvhBWsrUyPc0XVg"></a>**Video Editor Pro** | Turns raw clips into finished edits, Shorts and social posts with titles, motion graphics, captions and an original soundtrack, and finds clip-worthy moments in long videos | [@brflux](https://x.com/brflux) | [Add](https://x.ai/bot/3k-LvjLvhBWsrUyPc0XVg) |
 
 ---
 
