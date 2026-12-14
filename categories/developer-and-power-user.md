@@ -4,7 +4,7 @@
 
 Shell, local models, Mac tools, and bridges from other assistants.
 
-**17** bots. Third-party and unofficial. Read the template before you add it.
+**18** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -25,6 +25,7 @@ Shell, local models, Mac tools, and bridges from other assistants.
 - [Release Desk](#bot-ywPVDeM782GnBOYmsl_h0)
 - [iPhone Screenshot Bot](#bot-BlzS2Llj7_9VSmi3TjX0r)
 - [Hermes Optimizer](#bot-Arbkb1r_dbR0dXRkVYHOr)
+- [samwise](#bot-XVhPCRTLUKviN4Lr4-AlP)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -45,6 +46,7 @@ Shell, local models, Mac tools, and bridges from other assistants.
 | <a id="bot-ywPVDeM782GnBOYmsl_h0"></a>**Release Desk** | App Store release desk for iOS and Mac apps: checks your app via App Store Connect before submission and watches review and TestFlight | [@luisbarragan](https://x.com/luisbarragan) | [Add](https://x.ai/bot/ywPVDeM782GnBOYmsl_h0) |
 | <a id="bot-BlzS2Llj7_9VSmi3TjX0r"></a>**iPhone Screenshot Bot** | Turns app screenshots into clean iPhone mockups on a choice of backgrounds | [@RyDawg42](https://x.com/RyDawg42) | [Add](https://x.ai/bot/BlzS2Llj7_9VSmi3TjX0r) |
 | <a id="bot-Arbkb1r_dbR0dXRkVYHOr"></a>**Hermes Optimizer** | Keeps a Hermes Agent install fast and up to date: builds a knowledge vault from official docs, audits read-only, applies approved fixes with rollback and runs weekly maintenance | [@MichaelGannotti](https://x.com/MichaelGannotti) | [Add](https://x.ai/bot/Arbkb1r_dbR0dXRkVYHOr) |
+| <a id="bot-XVhPCRTLUKviN4Lr4-AlP"></a>**samwise** | A codebase gardener that spots recurring problems ("weeds") in incoming pull requests or a codebase and turns each fix into a rule so it doesn't come back. | [@poteto](https://x.com/poteto) | [Add](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP) |
 
 ---
 

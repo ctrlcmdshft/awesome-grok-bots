@@ -15,6 +15,9 @@ Third-party directories listed here are run by other people and are not endorsed
 | [Grok Bots Market](https://grokbotsmarket.com) | Independent third-party directory (~270 bots) sorted by task and connected app; many pages show run screenshots or a recorded demo, and each links to the x.ai share page |
 | [Grok Bot Directory](https://grok-bot.directory) | Community directory with Trending, Top and New tabs and per-bot add counts; it reviews submissions before listing |
 | [grokbot.guru: every official template](https://grokbot.guru/templates/) | Third-party list of all official marketplace templates with guides |
+| [gr0k.bot](https://gr0k.bot) | Independent directory of public Grok Bot templates, each with a short review and a link to the x.ai share page |
+| [Grok Bot Wiki](https://www.grokbotwiki.com/bots) | Community directory of public Grok Bot templates, searchable by task or app, with each bot page linking to its x.ai share page |
+| [GrokBot Zone](https://grokbot.zone) | Independent index of public Grok bot listings by job; each listing links to the x.ai share page |
 | X search: [`url:"x.ai/bot"`](https://x.com/search?q=url%3A%22x.ai%2Fbot%22&f=live) | Live feed of people sharing new bot links |
 | [Libby, Tool Scout](../categories/bot-tools.md#bot-8tBB5UzziKPPu8TQKTTET) ([@DarinRMcClure](https://x.com/DarinRMcClure)) | A bot on this list that scouts templates for any job and returns a ranked shortlist |
 | Template safety reminder | Third-party directories are not affiliated with xAI. Vet every bot (see [tips 1–7](tips-and-tricks.md#vetting-a-third-party-bot-before-you-add-it)) |

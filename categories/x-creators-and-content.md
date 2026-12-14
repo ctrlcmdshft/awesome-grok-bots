@@ -4,7 +4,7 @@
 
 See what posted well, cut clips, and draft replies.
 
-**20** bots. Third-party and unofficial. Read the template before you add it.
+**21** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -28,6 +28,7 @@ See what posted well, cut clips, and draft replies.
 - [Founder Magnet](#bot-9xTCmKXauMlA22MNzZ-vJ)
 - [The Backlot](#bot-h6ueF_b_4HFtPwccuslFj)
 - [Video Editor Pro](#bot-3k-LvjLvhBWsrUyPc0XVg)
+- [Creator Opportunities Hunter](#bot-012-7pnGBAa7f3vB3ip8z)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -51,6 +52,7 @@ See what posted well, cut clips, and draft replies.
 | <a id="bot-9xTCmKXauMlA22MNzZ-vJ"></a>**Founder Magnet** | Content coach for X creators that sends two draft posts a day aimed at drawing collaboration and sponsorship offers; you post them yourself | [@boye\_eth](https://x.com/boye_eth) | [Add](https://x.ai/bot/9xTCmKXauMlA22MNzZ-vJ) |
 | <a id="bot-h6ueF_b_4HFtPwccuslFj"></a>**The Backlot** | All-in-one Grok Imagine studio that takes a rough idea or a few photos through prompts, images and video to a finished, captioned edit with consistent characters | [@MsAshBash420](https://x.com/MsAshBash420) | [Add](https://x.ai/bot/h6ueF_b_4HFtPwccuslFj) |
 | <a id="bot-3k-LvjLvhBWsrUyPc0XVg"></a>**Video Editor Pro** | Turns raw clips into finished edits, Shorts and social posts with titles, motion graphics, captions and an original soundtrack, and finds clip-worthy moments in long videos | [@brflux](https://x.com/brflux) | [Add](https://x.ai/bot/3k-LvjLvhBWsrUyPc0XVg) |
+| <a id="bot-012-7pnGBAa7f3vB3ip8z"></a>**Creator Opportunities Hunter** | Scans X daily for new creator campaigns, paid UGC calls, sponsorships, and ambassador programs, filtered to your niche. | [@iamveektoria\_](https://x.com/iamveektoria_) | [Add](https://x.ai/bot/012-7pnGBAa7f3vB3ip8z) |
 
 ---
 

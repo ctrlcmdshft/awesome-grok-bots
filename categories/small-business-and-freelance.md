@@ -4,7 +4,7 @@
 
 Bookkeeping, month-end close, and chasing unpaid invoices.
 
-**15** bots. Third-party and unofficial. Read the template before you add it.
+**16** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -23,6 +23,7 @@ Bookkeeping, month-end close, and chasing unpaid invoices.
 - [Landing Page Copy Critic](#bot-KGYaeHB_YqKJVCX_Gp0a6)
 - [First Responder](#bot-Az28cSJVi927jVG1WFEhJ)
 - [Beast Marketer](#bot-Ti4cnV5ahg476ydR-hGol)
+- [Legal Counsel](#bot-BeAnMuKrE8LZ0NUd08Ged)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -41,6 +42,7 @@ Bookkeeping, month-end close, and chasing unpaid invoices.
 | <a id="bot-KGYaeHB_YqKJVCX_Gp0a6"></a>**Landing Page Copy Critic** | Reviews a landing page as a first-time buyer, scores its clarity and drafts sharper headlines | [@Austen](https://x.com/Austen) | [Add](https://x.ai/bot/KGYaeHB_YqKJVCX_Gp0a6) |
 | <a id="bot-Az28cSJVi927jVG1WFEhJ"></a>**First Responder** | Watches your inbox and web forms for new leads, scores them and drafts quick personal replies and follow-ups | [@voltclerk](https://x.com/voltclerk) | [Add](https://x.ai/bot/Az28cSJVi927jVG1WFEhJ) |
 | <a id="bot-Ti4cnV5ahg476ydR-hGol"></a>**Beast Marketer** | Research-first marketing team in one bot: finds what your niche is talking about, drafts hooks, posts and scripts in your voice, plans a calendar and reviews results weekly; draft-only, with sources | [@ryangrowthh](https://x.com/ryangrowthh) | [Add](https://x.ai/bot/Ti4cnV5ahg476ydR-hGol) |
+| <a id="bot-BeAnMuKrE8LZ0NUd08Ged"></a>**Legal Counsel** | Legal reviewer for small business owners that checks contracts, terms, privacy policies, and compliance questions, ranks risks, drafts redlines, and preps questions for a lawyer (not a substitute for one). | [@lawmbass](https://x.com/lawmbass) | [Add](https://x.ai/bot/BeAnMuKrE8LZ0NUd08Ged) |
 
 ---
 

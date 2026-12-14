@@ -4,7 +4,7 @@
 
 Research, news, reading, and learning.
 
-**25** bots. Third-party and unofficial. Read the template before you add it.
+**26** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -33,6 +33,7 @@ Research, news, reading, and learning.
 - [INDEXX · Save everything](#bot-Vn8tnMK2GyiFmnWNoF0gT)
 - [WhatsApper](#bot-Lr1qQk4Csgtz127NJPpQ2)
 - [Rabbit Hole](#bot-9dQm-Og5iVrM7bnfjSFvS)
+- [Civic Watchdog](#bot-mxOpz2q4i-6TbMUsJGKuV)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -61,6 +62,7 @@ Research, news, reading, and learning.
 | <a id="bot-Vn8tnMK2GyiFmnWNoF0gT"></a>**INDEXX · Save everything** | Turns Instagram saves and X bookmarks into a searchable, cited wiki in Google Drive or Dropbox | [@kevinrose](https://x.com/kevinrose) | [Add](https://x.ai/bot/Vn8tnMK2GyiFmnWNoF0gT) |
 | <a id="bot-Lr1qQk4Csgtz127NJPpQ2"></a>**WhatsApper** | Reads your WhatsApp chats and drafts replies in your voice; sends only after you approve | Martin Gontovnikas | [Add](https://x.ai/bot/Lr1qQk4Csgtz127NJPpQ2) |
 | <a id="bot-9dQm-Og5iVrM7bnfjSFvS"></a>**Rabbit Hole** | Curiosity coach for things you find on X and in AI news: send a post, screenshot or topic and it fact-checks it, explains it plainly and shows how to use it | [@Sivateja](https://x.com/Sivateja) | [Add](https://x.ai/bot/9dQm-Og5iVrM7bnfjSFvS) |
+| <a id="bot-mxOpz2q4i-6TbMUsJGKuV"></a>**Civic Watchdog** | Watches your city council, school board, and statehouse on the topics you care about, follows the money, and drafts public records requests. | [@EkoLovesYou](https://x.com/EkoLovesYou) | [Add](https://x.ai/bot/mxOpz2q4i-6TbMUsJGKuV) |
 
 ---
 

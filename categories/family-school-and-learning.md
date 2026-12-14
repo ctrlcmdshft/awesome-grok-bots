@@ -4,7 +4,7 @@
 
 School portals, IEPs, co-parenting, homework help, library cards, and languages.
 
-**9** bots. Third-party and unofficial. Read the template before you add it.
+**11** bots. Third-party and unofficial. Read the template before you add it.
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@ School portals, IEPs, co-parenting, homework help, library cards, and languages.
 | <a id="bot-wGlMEM1W5fXmmtuoyt_aO"></a>**Language Coach** | Tutor for any language: short daily lessons, voice drills for pronunciation and evening review quizzes | [@melvindvivas](https://x.com/melvindvivas) | [Add](https://x.ai/bot/wGlMEM1W5fXmmtuoyt_aO) |
 | <a id="bot-_-LDZX4_M3rfCzU-mhftn"></a>**Study Buddy** | Turns class slides or notes into a study guide, practice quizzes and flashcards for high school and college students, with exam reminders and spaced review | [@Mavmetax](https://x.com/Mavmetax) | [Add](https://x.ai/bot/_-LDZX4_M3rfCzU-mhftn) |
 | <a id="bot-hWr0h1qyoDRLr5mB6ZW6C"></a>**Mom Journey** | Short, calm check-ins from the first positive pregnancy test through age 5, with questions to bring to your next appointment | [@drbellahqw](https://x.com/drbellahqw) | [Add](https://x.ai/bot/hWr0h1qyoDRLr5mB6ZW6C) |
+| <a id="bot-VUfsbMkwIy1P_yrOxWaZT"></a>**Family Tree Detective** | Genealogy assistant that builds and maintains your family tree from FamilySearch, the National Archives, newspapers, and county records, citing a source for every find. | [@kcmcdonald](https://x.com/kcmcdonald) | [Add](https://x.ai/bot/VUfsbMkwIy1P_yrOxWaZT) |
+| <a id="bot-A-5G8VetGHtXG-G8OXRnb"></a>**Family Tree Detective (public records)** | Researches family history from free public records and puts a confidence label on every fact. | [@BrianRoemmele](https://x.com/BrianRoemmele) | [Add](https://x.ai/bot/A-5G8VetGHtXG-G8OXRnb) |
 
 ---
 

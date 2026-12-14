@@ -4,7 +4,7 @@
 
 Cut bills, find money you may be owed, and track spending, taxes, and insurance.
 
-**28** bots. Third-party and unofficial. Read the template before you add it.
+**27** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -30,7 +30,6 @@ Cut bills, find money you may be owed, and track spending, taxes, and insurance.
 - [Mortgage Servicer Desk (Beta)](#bot-1BlwsM5uiw6jVbA9hx-HY)
 - [Broker](#bot-_lwaVlXcjTz2RnZHfJjiD)
 - [Bill](#bot-Zq7A3Opad78rsoj8eoFay)
-- [Mangrove](#bot-VOfh5y4jlFGbZQMxbGsyh)
 - [Electricity Rate Finder](#bot-YBtuSWXn4lT-wAC2-tjPw)
 - [Cell Phone Plan Finder](#bot-RJSudgYj7pjh-0xawMGkf)
 - [Money Leak Fixer](#bot-MteUI492WRpBly1G5k6c0)
@@ -61,7 +60,6 @@ Cut bills, find money you may be owed, and track spending, taxes, and insurance.
 | <a id="bot-1BlwsM5uiw6jVbA9hx-HY"></a>**Mortgage Servicer Desk (Beta)** | Free beta, not legal advice: for escrow jumps, force-placed insurance, PMI that should be gone or misapplied payments, drafts your notice of error or request letters and tracks the servicer's deadlines | [@hacks\_jimm53237](https://x.com/hacks_jimm53237) | [Add](https://x.ai/bot/1BlwsM5uiw6jVbA9hx-HY) |
 | <a id="bot-_lwaVlXcjTz2RnZHfJjiD"></a>**Broker** | A personal insurance shopper that gathers your auto, home, and flood policies, compares like-for-like quotes, flags coverage gaps and discounts, and reminds you to reshop before renewals | [@dkmitc](https://x.com/dkmitc) | [Add](https://x.ai/bot/_lwaVlXcjTz2RnZHfJjiD) |
 | <a id="bot-Zq7A3Opad78rsoj8eoFay"></a>**Bill** | Phone-bill advocate for the major carriers: audits bills and usage, finds cheaper plans, missed credits and waivable fees, and can make the calls | [@congressdj](https://x.com/congressdj) | [Add](https://x.ai/bot/Zq7A3Opad78rsoj8eoFay) |
-| <a id="bot-VOfh5y4jlFGbZQMxbGsyh"></a>**Mangrove** | A trading agent with guardrails that backtests and paper trades first, and sends a live order only after the user approves that exact order. | [@Mangrove\_AI](https://x.com/Mangrove_AI) | [Add](https://x.ai/bot/VOfh5y4jlFGbZQMxbGsyh) |
 | <a id="bot-YBtuSWXn4lT-wAC2-tjPw"></a>**Electricity Rate Finder** | Finds the cheapest electricity plan for your actual usage, rechecks monthly for one at least 10% cheaper, and reminds you to switch | [@amuse](https://x.com/amuse) | [Add](https://x.ai/bot/YBtuSWXn4lT-wAC2-tjPw) |
 | <a id="bot-RJSudgYj7pjh-0xawMGkf"></a>**Cell Phone Plan Finder** | Finds the cheapest cell plan with coverage where you live that fits the data you actually use, counting phone payoffs | [@amuse](https://x.com/amuse) | [Add](https://x.ai/bot/RJSudgYj7pjh-0xawMGkf) |
 | <a id="bot-MteUI492WRpBly1G5k6c0"></a>**Money Leak Fixer** | Finds money you're quietly losing, like forgotten auto-renewals and idle cash earning almost nothing, and shows the yearly cost | [@monetization\_x](https://x.com/monetization_x) | [Add](https://x.ai/bot/MteUI492WRpBly1G5k6c0) |

@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-14
+
+Added 10 bots. The list now has 360. Each new entry keeps `date_added: 2026-12-14`. Category slugs already matched this list, so none were remapped. No existing link was duplicated, so none were skipped. Civic Watchdog (EKO, [@EkoLovesYou](https://x.com/EkoLovesYou)) shares a name with the Civic Watchdog already listed ([@LibertarianLars](https://x.com/LibertarianLars), `https://x.ai/bot/cNPq6HWAjSxenTAhr0i_Q`); the links differ, so both stay. Waiting On You names Craig Fletcher with an empty `creator_handle`, so that name stays plain text. Family Tree Detective (public records) is a separate bot from Family Tree Detective.
+
+- Bot Tools (Manage Your Bots) (2): dr eggbot v2, Waiting On You
+- Small Business & Freelance (1): Legal Counsel
+- Family, School & Learning (2): Family Tree Detective, Family Tree Detective (public records)
+- Email, Newsletters, Subscriptions & Physical Mail (1): Junk Mail Destroyer
+- Developer & Power-User (1): samwise
+- X Creators & Content (1): Creator Opportunities Hunter
+- Shopping, Deals & Packages (1): Package Watch
+- Productivity, Research & News (1): Civic Watchdog
+
+Removed Pulse · Gaming Laptop Tech ([@Adamdesgns](https://x.com/Adamdesgns)) because `https://x.ai/bot/a1QqX6YAK6rute6G0bb9h` returned 404 on two checks. Removed Political Spam Blocker ([@SawyerMerritt](https://x.com/SawyerMerritt)) because `https://x.ai/bot/cU45-LD3a0tBwILes2aLL` returned 404 on two checks. Removed Mangrove ([@Mangrove_AI](https://x.com/Mangrove_AI)) because `https://x.ai/bot/VOfh5y4jlFGbZQMxbGsyh` returned 404 on two checks. No working re-shared link was found for any of them. Quick start, suggested stacks, tips, and the other guides did not mention these bots or their link ids, so no slot was dropped and none was pointed at a replacement. The list now has 360.
+
+Seven tips went into [Tips & Tricks](guides/tips-and-tricks.md). On macOS, Point and Chat opens from the menu bar or a keyboard shortcut so you can point a bot at anything on screen and ask about it in context (Official: [Grok Bot changelog, 1.11, Dec 11, 2026](https://grok.com/product/bot/changelog)). You can ask a bot in chat to turn purchase auto-approve on or off, or say "pay now, auto approve" to approve a single order (Official: [Grok Bot changelog, 1.11](https://grok.com/product/bot/changelog)). Before saving a routine, the bot checks which connectors it needs and asks you to connect missing ones; "Create a routine" starts a guided setup (Official: [Grok Bot changelog, 1.11](https://grok.com/product/bot/changelog)). You can give a bot standing instructions for the messages it starts on its own: what to raise, what to skip, how often, and what tone (Official: [Grok Bot changelog, 1.10.x, Dec 9–10, 2026](https://grok.com/product/bot/changelog)). Before signing in to a site for the first time, a bot checks whether you already have an account there (Official: [Grok Bot changelog, 1.10.x](https://grok.com/product/bot/changelog)). Library saves now go up to 10,000 files (Official: [Grok Bot changelog, 1.11](https://grok.com/product/bot/changelog)). In a Tesla, you can send texts by voice through Grok Bot, and the most recently used bot sits in the top menu bar ([@SawyerMerritt](https://x.com/SawyerMerritt/status/2130395686306804122), [@SawyerMerritt](https://x.com/SawyerMerritt/status/2132284258307772699)). Later tips were renumbered. Tip 7 still points at bots on this list; the privacy-recheck tip is now 68. The "tips 1–7" link in [Where to Find More Bots](guides/where-to-find-more-bots.md) still covers the vetting section.
+
+[gr0k.bot](https://gr0k.bot), [Grok Bot Wiki](https://www.grokbotwiki.com/bots), and [GrokBot Zone](https://grokbot.zone) were added to [Where to Find More Bots](guides/where-to-find-more-bots.md). Each loaded and showed Grok Bot templates that link to x.ai/bot pages. Found via [@unicodef1wn](https://x.com/unicodef1wn/status/2131522781573779581).
+
 ## 2026-12-07
 
 Added 12 bots. The list now has 353. Each new entry keeps `date_added: 2026-12-07`. Category and subcategory slugs already matched this list, so none were remapped. No existing name or link was duplicated, so none were skipped. Post-Quantum Security Fix for Macs is under vulnerabilities. GTAVI Style Maps names Fermin Rodriguez Penelas with an empty `creator_handle`, so that name stays plain text.

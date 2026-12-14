@@ -4,7 +4,7 @@
 
 Build plugins, cut routine usage, and back up bot setups.
 
-**21** bots. Third-party and unofficial. Read the template before you add it.
+**23** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -29,6 +29,8 @@ Build plugins, cut routine usage, and back up bot setups.
 - [Live Bot Map](#bot-74waKUTMnScf5UIudfo4f)
 - [Chief of Staff](#bot-gBu4zMhtjvcot9XlYQ9v8)
 - [BotDuplicator](#bot-7iQt9Mvk9AFKZAUiG9Wia)
+- [dr eggbot v2](#bot-rJW52lmFLtCvy2tSHcIag)
+- [Waiting On You](#bot-CxqKS64Ff7cUDwnTjR7y6)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -53,6 +55,8 @@ Build plugins, cut routine usage, and back up bot setups.
 | <a id="bot-74waKUTMnScf5UIudfo4f"></a>**Live Bot Map** | Shows a live animated map of every bot you run | [@kylekane](https://x.com/kylekane) | [Add](https://x.ai/bot/74waKUTMnScf5UIudfo4f) |
 | <a id="bot-gBu4zMhtjvcot9XlYQ9v8"></a>**Chief of Staff** | One point of contact that routes your requests to your other bots and tracks each task | [@ashleyschendel](https://x.com/ashleyschendel) | [Add](https://x.ai/bot/gBu4zMhtjvcot9XlYQ9v8) |
 | <a id="bot-7iQt9Mvk9AFKZAUiG9Wia"></a>**BotDuplicator** | When a bot slows down because its chat is too long, makes a fresh copy with a short chat that keeps everything and makes sure no routine runs twice | [@CarolinaDill](https://x.com/CarolinaDill) | [Add](https://x.ai/bot/7iQt9Mvk9AFKZAUiG9Wia) |
+| <a id="bot-rJW52lmFLtCvy2tSHcIag"></a>**dr eggbot v2** | Designs tight, single-job Grok Bots: interviews you about the job you want off your plate, then builds a bot that runs it on its own. | [@poteto](https://x.com/poteto) | [Add](https://x.ai/bot/rJW52lmFLtCvy2tSHcIag) |
+| <a id="bot-CxqKS64Ff7cUDwnTjR7y6"></a>**Waiting On You** | A nightly sweep of your bots' chats that pulls out everything waiting on you: unanswered questions, pending decisions, and stalled bot work. | Craig Fletcher | [Add](https://x.ai/bot/CxqKS64Ff7cUDwnTjR7y6) |
 
 ---
 

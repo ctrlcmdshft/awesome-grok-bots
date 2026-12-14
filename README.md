@@ -1,9 +1,9 @@
 # Awesome Grok Bots
 
-[![Bots](https://img.shields.io/badge/bots-353-2563eb?style=flat-square)](#categories)
-[![Updated December 7, 2026](https://img.shields.io/badge/updated-2026--12--07-64748b?style=flat-square)](CHANGELOG.md)
+[![Bots](https://img.shields.io/badge/bots-360-2563eb?style=flat-square)](#categories)
+[![Updated December 14, 2026](https://img.shields.io/badge/updated-2026--12--14-64748b?style=flat-square)](CHANGELOG.md)
 
-A curated list of **353** third-party Grok Bots. Privacy and cleanup come first: people-search removals, spam, inboxes, and old posts. The rest cover security, home network, money, shopping, productivity, and everyday life.
+A curated list of **360** third-party Grok Bots. Privacy and cleanup come first: people-search removals, spam, inboxes, and old posts. The rest cover security, home network, money, shopping, productivity, and everyday life.
 
 These bots are unofficial and third-party. They are not made or endorsed by xAI. Review each bot before you add it. Most ask before they send email, file a form, delete, or block anything.
 
@@ -17,29 +17,29 @@ Counts and category pages are generated from [`data/bots.yaml`](data/bots.yaml).
 - [Categories](#categories)
   - [Privacy and cleanup](#privacy)
     - [People-Search & Data Broker Removal](categories/people-search-and-data-brokers.md) (16)
-    - [Spam Calls & Do Not Call](categories/spam-calls-and-do-not-call.md) (9)
-    - [Email, Newsletters, Subscriptions & Physical Mail](categories/email-newsletters-and-mail.md) (17)
+    - [Spam Calls & Do Not Call](categories/spam-calls-and-do-not-call.md) (8)
+    - [Email, Newsletters, Subscriptions & Physical Mail](categories/email-newsletters-and-mail.md) (18)
     - [X (Twitter) Cleanup](categories/x-cleanup.md) (13)
     - [Bonus / Adjacent](categories/bonus-and-adjacent.md) (5)
   - [Security and home network](#security)
     - [Security & Bot Safety](categories/security-and-bot-safety.md) (51)
-    - [Home Network, Smart Home & Tech Help](categories/home-network-and-tech.md) (38)
+    - [Home Network, Smart Home & Tech Help](categories/home-network-and-tech.md) (37)
   - [Money and shopping](#money)
-    - [Money, Bills & Insurance](categories/money-bills-and-insurance.md) (28)
+    - [Money, Bills & Insurance](categories/money-bills-and-insurance.md) (27)
     - [Renters, Legal & Benefits](categories/renters-legal-and-benefits.md) (4)
-    - [Shopping, Deals & Packages](categories/shopping-deals-and-packages.md) (15)
+    - [Shopping, Deals & Packages](categories/shopping-deals-and-packages.md) (16)
   - [Work and tools](#work)
-    - [Productivity, Research & News](categories/productivity-research-and-news.md) (25)
-    - [Small Business & Freelance](categories/small-business-and-freelance.md) (15)
-    - [Developer & Power-User](categories/developer-and-power-user.md) (17)
-    - [Bot Tools (Manage Your Bots)](categories/bot-tools.md) (21)
+    - [Productivity, Research & News](categories/productivity-research-and-news.md) (26)
+    - [Small Business & Freelance](categories/small-business-and-freelance.md) (16)
+    - [Developer & Power-User](categories/developer-and-power-user.md) (18)
+    - [Bot Tools (Manage Your Bots)](categories/bot-tools.md) (23)
   - [Home and life](#life)
     - [Home, Car & Household](categories/home-car-and-household.md) (15)
-    - [Family, School & Learning](categories/family-school-and-learning.md) (9)
+    - [Family, School & Learning](categories/family-school-and-learning.md) (11)
     - [Health, Fitness & Food](categories/health-fitness-and-food.md) (10)
     - [Travel](categories/travel.md) (12)
     - [Career & Job Search](categories/career-and-job-search.md) (5)
-    - [X Creators & Content](categories/x-creators-and-content.md) (20)
+    - [X Creators & Content](categories/x-creators-and-content.md) (21)
     - [Fun & Lifestyle](categories/fun-and-lifestyle.md) (8)
 - [Guides](#guides)
   - [Suggested Stacks](guides/suggested-stacks.md)
@@ -70,22 +70,20 @@ More combinations are on [Suggested Stacks](guides/suggested-stacks.md).
 <a id="recently-added"></a>
 ## Recently added
 
-12 bots with `date_added` on December 7, 2026.
+10 bots with `date_added` on December 14, 2026.
 
 | Bot | What it does | Creator | Category | Link |
 | --- | --- | --- | --- | --- |
-| [Doctor Visit Prep](categories/health-fitness-and-food.md#bot-ELx1ynSiMG8P_6Skqk-2f) | Turns your Apple Health data into a short, doctor-ready PDF plus a one-page list of your questions; patient data, not a diagnosis | [@BrianRoemmele](https://x.com/BrianRoemmele) | [Health, Fitness & Food](categories/health-fitness-and-food.md) | [Add](https://x.ai/bot/ELx1ynSiMG8P_6Skqk-2f) |
-| [Post-Quantum Security Fix for Macs](categories/security-and-bot-safety.md#bot-Jem7EggwItBuGvLJYo--_) | Checks whether your Mac's SSH skips post-quantum encryption and walks you through the two-minute fix | [@amuse](https://x.com/amuse) | [Security & Bot Safety](categories/security-and-bot-safety.md) | [Add](https://x.ai/bot/Jem7EggwItBuGvLJYo--_) |
-| [Beast Marketer](categories/small-business-and-freelance.md#bot-Ti4cnV5ahg476ydR-hGol) | Research-first marketing team in one bot: finds what your niche is talking about, drafts hooks, posts and scripts in your voice, plans a calendar and reviews results weekly; draft-only, with sources | [@ryangrowthh](https://x.com/ryangrowthh) | [Small Business & Freelance](categories/small-business-and-freelance.md) | [Add](https://x.ai/bot/Ti4cnV5ahg476ydR-hGol) |
-| [Founder Magnet](categories/x-creators-and-content.md#bot-9xTCmKXauMlA22MNzZ-vJ) | Content coach for X creators that sends two draft posts a day aimed at drawing collaboration and sponsorship offers; you post them yourself | [@boye\_eth](https://x.com/boye_eth) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/9xTCmKXauMlA22MNzZ-vJ) |
-| [The Backlot](categories/x-creators-and-content.md#bot-h6ueF_b_4HFtPwccuslFj) | All-in-one Grok Imagine studio that takes a rough idea or a few photos through prompts, images and video to a finished, captioned edit with consistent characters | [@MsAshBash420](https://x.com/MsAshBash420) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/h6ueF_b_4HFtPwccuslFj) |
-| [Hermes Optimizer](categories/developer-and-power-user.md#bot-Arbkb1r_dbR0dXRkVYHOr) | Keeps a Hermes Agent install fast and up to date: builds a knowledge vault from official docs, audits read-only, applies approved fixes with rollback and runs weekly maintenance | [@MichaelGannotti](https://x.com/MichaelGannotti) | [Developer & Power-User](categories/developer-and-power-user.md) | [Add](https://x.ai/bot/Arbkb1r_dbR0dXRkVYHOr) |
-| [Mom Journey](categories/family-school-and-learning.md#bot-hWr0h1qyoDRLr5mB6ZW6C) | Short, calm check-ins from the first positive pregnancy test through age 5, with questions to bring to your next appointment | [@drbellahqw](https://x.com/drbellahqw) | [Family, School & Learning](categories/family-school-and-learning.md) | [Add](https://x.ai/bot/hWr0h1qyoDRLr5mB6ZW6C) |
-| [GTAVI Style Maps](categories/fun-and-lifestyle.md#bot-5pcDpuOeXTgAcVMUpOvVW) | Turns any city or town into a print-ready map poster in the GTA 6 map style, built from real OpenStreetMap and Overture data | Fermin Rodriguez Penelas | [Fun & Lifestyle](categories/fun-and-lifestyle.md) | [Add](https://x.ai/bot/5pcDpuOeXTgAcVMUpOvVW) |
-| [BotDuplicator](categories/bot-tools.md#bot-7iQt9Mvk9AFKZAUiG9Wia) | When a bot slows down because its chat is too long, makes a fresh copy with a short chat that keeps everything and makes sure no routine runs twice | [@CarolinaDill](https://x.com/CarolinaDill) | [Bot Tools (Manage Your Bots)](categories/bot-tools.md) | [Add](https://x.ai/bot/7iQt9Mvk9AFKZAUiG9Wia) |
-| [Freebie Finder](categories/shopping-deals-and-packages.md#bot-KzwRsh9lTaWw8m5pq3_C0) | Finds free samples, brand giveaways, sweepstakes and free game drops, each scam-checked with an official link, cost and end date | [@1776\_13](https://x.com/1776_13) | [Shopping, Deals & Packages](categories/shopping-deals-and-packages.md) | [Add](https://x.ai/bot/KzwRsh9lTaWw8m5pq3_C0) |
-| [Video Editor Pro](categories/x-creators-and-content.md#bot-3k-LvjLvhBWsrUyPc0XVg) | Turns raw clips into finished edits, Shorts and social posts with titles, motion graphics, captions and an original soundtrack, and finds clip-worthy moments in long videos | [@brflux](https://x.com/brflux) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/3k-LvjLvhBWsrUyPc0XVg) |
-| [Rabbit Hole](categories/productivity-research-and-news.md#bot-9dQm-Og5iVrM7bnfjSFvS) | Curiosity coach for things you find on X and in AI news: send a post, screenshot or topic and it fact-checks it, explains it plainly and shows how to use it | [@Sivateja](https://x.com/Sivateja) | [Productivity, Research & News](categories/productivity-research-and-news.md) | [Add](https://x.ai/bot/9dQm-Og5iVrM7bnfjSFvS) |
+| [dr eggbot v2](categories/bot-tools.md#bot-rJW52lmFLtCvy2tSHcIag) | Designs tight, single-job Grok Bots: interviews you about the job you want off your plate, then builds a bot that runs it on its own. | [@poteto](https://x.com/poteto) | [Bot Tools (Manage Your Bots)](categories/bot-tools.md) | [Add](https://x.ai/bot/rJW52lmFLtCvy2tSHcIag) |
+| [Legal Counsel](categories/small-business-and-freelance.md#bot-BeAnMuKrE8LZ0NUd08Ged) | Legal reviewer for small business owners that checks contracts, terms, privacy policies, and compliance questions, ranks risks, drafts redlines, and preps questions for a lawyer (not a substitute for one). | [@lawmbass](https://x.com/lawmbass) | [Small Business & Freelance](categories/small-business-and-freelance.md) | [Add](https://x.ai/bot/BeAnMuKrE8LZ0NUd08Ged) |
+| [Family Tree Detective](categories/family-school-and-learning.md#bot-VUfsbMkwIy1P_yrOxWaZT) | Genealogy assistant that builds and maintains your family tree from FamilySearch, the National Archives, newspapers, and county records, citing a source for every find. | [@kcmcdonald](https://x.com/kcmcdonald) | [Family, School & Learning](categories/family-school-and-learning.md) | [Add](https://x.ai/bot/VUfsbMkwIy1P_yrOxWaZT) |
+| [Family Tree Detective (public records)](categories/family-school-and-learning.md#bot-A-5G8VetGHtXG-G8OXRnb) | Researches family history from free public records and puts a confidence label on every fact. | [@BrianRoemmele](https://x.com/BrianRoemmele) | [Family, School & Learning](categories/family-school-and-learning.md) | [Add](https://x.ai/bot/A-5G8VetGHtXG-G8OXRnb) |
+| [Junk Mail Destroyer](categories/email-newsletters-and-mail.md#bot-SVKs0TVrSpUKc3IRRn3Sn) | Clears junk out of your email inbox and keeps it clean with a weekly check, showing the list and waiting for your OK before trashing anything. | [@JVonFSDinMD](https://x.com/JVonFSDinMD) | [Email, Newsletters, Subscriptions & Physical Mail](categories/email-newsletters-and-mail.md) | [Add](https://x.ai/bot/SVKs0TVrSpUKc3IRRn3Sn) |
+| [samwise](categories/developer-and-power-user.md#bot-XVhPCRTLUKviN4Lr4-AlP) | A codebase gardener that spots recurring problems ("weeds") in incoming pull requests or a codebase and turns each fix into a rule so it doesn't come back. | [@poteto](https://x.com/poteto) | [Developer & Power-User](categories/developer-and-power-user.md) | [Add](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP) |
+| [Creator Opportunities Hunter](categories/x-creators-and-content.md#bot-012-7pnGBAa7f3vB3ip8z) | Scans X daily for new creator campaigns, paid UGC calls, sponsorships, and ambassador programs, filtered to your niche. | [@iamveektoria\_](https://x.com/iamveektoria_) | [X Creators & Content](categories/x-creators-and-content.md) | [Add](https://x.ai/bot/012-7pnGBAa7f3vB3ip8z) |
+| [Package Watch](categories/shopping-deals-and-packages.md#bot-XVvSeHt7yCv8gtSCxgS3t) | One list for every package from every store and carrier, with shipping emails filed in your inbox and a heads-up when a delivery stalls. | [@Kevin\_Logan](https://x.com/Kevin_Logan) | [Shopping, Deals & Packages](categories/shopping-deals-and-packages.md) | [Add](https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t) |
+| [Civic Watchdog](categories/productivity-research-and-news.md#bot-mxOpz2q4i-6TbMUsJGKuV) | Watches your city council, school board, and statehouse on the topics you care about, follows the money, and drafts public records requests. | [@EkoLovesYou](https://x.com/EkoLovesYou) | [Productivity, Research & News](categories/productivity-research-and-news.md) | [Add](https://x.ai/bot/mxOpz2q4i-6TbMUsJGKuV) |
+| [Waiting On You](categories/bot-tools.md#bot-CxqKS64Ff7cUDwnTjR7y6) | A nightly sweep of your bots' chats that pulls out everything waiting on you: unanswered questions, pending decisions, and stalled bot work. | Craig Fletcher | [Bot Tools (Manage Your Bots)](categories/bot-tools.md) | [Add](https://x.ai/bot/CxqKS64Ff7cUDwnTjR7y6) |
 
 <a id="categories"></a>
 ## Categories
@@ -96,8 +94,8 @@ More combinations are on [Suggested Stacks](guides/suggested-stacks.md).
 Removing personal data, stopping spam, cleaning inboxes, and shrinking an online footprint.
 
 - [**People-Search & Data Broker Removal**](categories/people-search-and-data-brokers.md) (16) — Find people-search and data-broker listings, file removals, and recheck.
-- [**Spam Calls & Do Not Call**](categories/spam-calls-and-do-not-call.md) (9) — Get a number off telemarketer lists, report scam calls, and screen suspicious calls.
-- [**Email, Newsletters, Subscriptions & Physical Mail**](categories/email-newsletters-and-mail.md) (17) — Unsubscribe, cancel recurring charges, triage inboxes, and stop junk mail.
+- [**Spam Calls & Do Not Call**](categories/spam-calls-and-do-not-call.md) (8) — Get a number off telemarketer lists, report scam calls, and screen suspicious calls.
+- [**Email, Newsletters, Subscriptions & Physical Mail**](categories/email-newsletters-and-mail.md) (18) — Unsubscribe, cancel recurring charges, triage inboxes, and stop junk mail.
 - [**X (Twitter) Cleanup**](categories/x-cleanup.md) (13) — Audit old posts and clean followers, following, and spam accounts on X.
 - [**Bonus / Adjacent**](categories/bonus-and-adjacent.md) (5) — Nearby privacy jobs: credit-report errors, phishing checks, account lockdown, and refunds.
 
@@ -107,26 +105,26 @@ Removing personal data, stopping spam, cleaning inboxes, and shrinking an online
 Vetting bots, account security, scams, patches, and the home network.
 
 - [**Security & Bot Safety**](categories/security-and-bot-safety.md) (51) — Vet third-party bots before you add them, lock down accounts, catch scams, and watch for vulnerabilities that touch what you run.
-- [**Home Network, Smart Home & Tech Help**](categories/home-network-and-tech.md) (38) — Homelab and self-hosted helpers, UniFi and Tailscale admins, Wi-Fi fixes, Home Assistant, and everyday tech help.
+- [**Home Network, Smart Home & Tech Help**](categories/home-network-and-tech.md) (37) — Homelab and self-hosted helpers, UniFi and Tailscale admins, Wi-Fi fixes, Home Assistant, and everyday tech help.
 
 <a id="money"></a>
 ### Money and shopping
 
 Bills, insurance, shopping, and packages.
 
-- [**Money, Bills & Insurance**](categories/money-bills-and-insurance.md) (28) — Cut bills, find money you may be owed, and track spending, taxes, and insurance.
+- [**Money, Bills & Insurance**](categories/money-bills-and-insurance.md) (27) — Cut bills, find money you may be owed, and track spending, taxes, and insurance.
 - [**Renters, Legal & Benefits**](categories/renters-legal-and-benefits.md) (4) — Leases and deposits, consumer-rights letters, property-tax appeals, and veterans' claims.
-- [**Shopping, Deals & Packages**](categories/shopping-deals-and-packages.md) (15) — Compare prices, watch drops, track packages, and shop for cars or resale.
+- [**Shopping, Deals & Packages**](categories/shopping-deals-and-packages.md) (16) — Compare prices, watch drops, track packages, and shop for cars or resale.
 
 <a id="work"></a>
 ### Work and tools
 
 Research, developer tools, and bots that manage other bots.
 
-- [**Productivity, Research & News**](categories/productivity-research-and-news.md) (25) — Research, news, reading, and learning.
-- [**Small Business & Freelance**](categories/small-business-and-freelance.md) (15) — Bookkeeping, month-end close, and chasing unpaid invoices.
-- [**Developer & Power-User**](categories/developer-and-power-user.md) (17) — Shell, local models, Mac tools, and bridges from other assistants.
-- [**Bot Tools (Manage Your Bots)**](categories/bot-tools.md) (21) — Build plugins, cut routine usage, and back up bot setups.
+- [**Productivity, Research & News**](categories/productivity-research-and-news.md) (26) — Research, news, reading, and learning.
+- [**Small Business & Freelance**](categories/small-business-and-freelance.md) (16) — Bookkeeping, month-end close, and chasing unpaid invoices.
+- [**Developer & Power-User**](categories/developer-and-power-user.md) (18) — Shell, local models, Mac tools, and bridges from other assistants.
+- [**Bot Tools (Manage Your Bots)**](categories/bot-tools.md) (23) — Build plugins, cut routine usage, and back up bot setups.
 
 <a id="life"></a>
 ### Home and life
@@ -134,11 +132,11 @@ Research, developer tools, and bots that manage other bots.
 Home, health, travel, work, and everything else.
 
 - [**Home, Car & Household**](categories/home-car-and-household.md) (15) — Warranties, maintenance, home search, and contractor bids.
-- [**Family, School & Learning**](categories/family-school-and-learning.md) (9) — School portals, IEPs, co-parenting, homework help, library cards, and languages.
+- [**Family, School & Learning**](categories/family-school-and-learning.md) (11) — School portals, IEPs, co-parenting, homework help, library cards, and languages.
 - [**Health, Fitness & Food**](categories/health-fitness-and-food.md) (10) — Training, meals, insurance claims, and appointment prep.
 - [**Travel**](categories/travel.md) (12) — Road trips, flights, parks, packing, and snow.
 - [**Career & Job Search**](categories/career-and-job-search.md) (5) — Find roles, tailor a resume, and practice interviews.
-- [**X Creators & Content**](categories/x-creators-and-content.md) (20) — See what posted well, cut clips, and draft replies.
+- [**X Creators & Content**](categories/x-creators-and-content.md) (21) — See what posted well, cut clips, and draft replies.
 - [**Fun & Lifestyle**](categories/fun-and-lifestyle.md) (8) — Sports, skywatching, tabletop games, and voting.
 
 <a id="guides"></a>

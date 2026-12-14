@@ -4,7 +4,7 @@
 
 Unsubscribe, cancel recurring charges, triage inboxes, and stop junk mail.
 
-**17** bots. Third-party and unofficial. Read the template before you add it.
+**18** bots. Third-party and unofficial. Read the template before you add it.
 
 ## On this page
 
@@ -25,6 +25,7 @@ Unsubscribe, cancel recurring charges, triage inboxes, and stop junk mail.
 - [Reply-Only Inbox](#bot-eLbpNePyctDIPNHImm6Qi)
 - [Inbox Sorter](#bot-j8yNU7RzUmN3oB3IrnRo8)
 - [Email Bot](#bot-v5U_zbJBHfp6jZU6R3buT)
+- [Junk Mail Destroyer](#bot-SVKs0TVrSpUKc3IRRn3Sn)
 
 | Bot | What it does | Creator | Link |
 | --- | --- | --- | --- |
@@ -45,6 +46,7 @@ Unsubscribe, cancel recurring charges, triage inboxes, and stop junk mail.
 | <a id="bot-eLbpNePyctDIPNHImm6Qi"></a>**Reply-Only Inbox** | Zeroes a huge unread pile, then only pings you for emails that actually need a reply; drafts stay behind your approval | [@TONYxTWO](https://x.com/TONYxTWO) | [Add](https://x.ai/bot/eLbpNePyctDIPNHImm6Qi) |
 | <a id="bot-j8yNU7RzUmN3oB3IrnRo8"></a>**Inbox Sorter** | Email triage that never sends: sorts mail into needs-reply, FYI, receipts and newsletters, flags the few that matter, and drafts replies | [@natebuildsgroks](https://x.com/natebuildsgroks) | [Add](https://x.ai/bot/j8yNU7RzUmN3oB3IrnRo8) |
 | <a id="bot-v5U_zbJBHfp6jZU6R3buT"></a>**Email Bot** | Hourly inbox triage across accounts: archives noise, unsubscribes from junk, keeps what needs you, and drafts replies in your voice; never sends | [@Austen](https://x.com/Austen) | [Add](https://x.ai/bot/v5U_zbJBHfp6jZU6R3buT) |
+| <a id="bot-SVKs0TVrSpUKc3IRRn3Sn"></a>**Junk Mail Destroyer** | Clears junk out of your email inbox and keeps it clean with a weekly check, showing the list and waiting for your OK before trashing anything. | [@JVonFSDinMD](https://x.com/JVonFSDinMD) | [Add](https://x.ai/bot/SVKs0TVrSpUKc3IRRn3Sn) |
 
 ---
 
